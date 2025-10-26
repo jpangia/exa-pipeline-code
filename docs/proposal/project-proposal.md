@@ -35,16 +35,42 @@ Use Case: Pushing to a feature branch triggers linting, style checking, and unit
 The pipeline is intended to run as follows:
 
 (see the below sections for details on each stage)
-![Diagram](./pipeline-design.svg)
+![Diagram](./pipeline-design.png)
 
-## Build
+## Debug Build
+Here we build the code with debug flags enabled in the compiler, and debugging-appropriate optimizations. 
+
+This will be done in a standard Rust via rustup Docker container, possibly with additional project dependencies installed. 
+
+## Optimized Build
+Here we build the code with production-level optimizations and no debug flags. This build is used for testing code before releasing it.
+
+This will likely be done using the same container as the Debug Build stage.
 
 ## Validation
+Here we run style checking and linting of the code before we test it. We will use [`rustfmt`](https://github.com/rust-lang/rustfmt) for format checking, and linting will be done using [`clippy`](https://github.com/rust-lang/rust-clippy). If significant limitations are encountered, we may switch to other tools.
+
+This will be done in dedicated Docker images: one with `rustfmt` installed, another with `clippy` installed
 
 ## Unit Tests
+Here, we run unit tests defined for each of the application's functions. 
 
-## Integration Tests
+This will likely be done using the same container as the build stages.
 
 ## Build Debian Package
+Here we will generate a debian package from the project code. This will be done either [`cargo-bundle`](https://github.com/burtonageo/cargo-bundle) or [`cargo-deb`](https://github.com/kornelski/cargo-deb).
+
+A dedicated Docker container will be used, with the appropriate tool installed.
+
+## Integration Tests
+Here we run larger integration tests that reflect real usage of the application, using scripted invocations of the application along with evaluation of the output and system state after application execution. 
+
+The environment will differ slightly depending on what stage triggered the integration test stage. If the debian package build triggers the integration tests, the app will be installed using the debian package. If the release code triggered the integration tests, the app will be installed from source using `cargo`.
+
+Integration tests will be run on a bare-metal server provisioned using an Ansible playbook.
 
 ## Release
+Here we create a tag and release for the newly validated release code. The release will be hosted in the app repo, and will include both source code, and the generated debian package.
+
+## stretch goal
+If there is time, it would be nice to integrate code security scanning with [Snyk](https://snyk.io/product/snyk-code/) ([plans](https://snyk.io/plans/)). They [support Rust](https://docs.snyk.io/supported-languages/supported-languages-list/rust) and offer [100 free scans per month](https://snyk.io/blog/snyk-code-now-available-free-sast/)
