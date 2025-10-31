@@ -4,8 +4,12 @@ TODO
 # Project Proposal
 [see this document](./docs/proposal/project-proposal.md)
 
-# Companion Repo
-The application that this pipeline is built for is found at: https://github.ncsu.edu/jpangia/exa-pipelined
+# File Structure
+The application that this pipeline is built for is found at: [exa-pipelined](./exa-pipelined/)
+
+The pipeline code will be found in [.github](./.github)
+
+Non-code deliverables will be found in [docs](./docs)
 
 # Team
 Just me ([@jpangia](https://github.ncsu.edu/jpangia))
@@ -20,8 +24,8 @@ Just me ([@jpangia](https://github.ncsu.edu/jpangia))
 
 
 TODO:
-- [ ] turn each TODO into a draft PR after getting clarification on practices and repo structure
-- [ ] get code running
+- [x] turn each TODO into a draft PR after getting clarification on practices and repo structure
+- [x] get code running
 - [ ] build stages
 - [ ] clippy
 - [ ] rustfmt
@@ -30,3 +34,4 @@ TODO:
 - [ ] build deb
 - [ ] provisioning Ansible
 - [ ] integration tests
+- [ ] Last: Enable branch protection rules on `main` and `release-*` branches
