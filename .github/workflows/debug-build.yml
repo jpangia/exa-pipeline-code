@@ -22,7 +22,7 @@ jobs:
           cd exa-pipelined
           cargo build
           ls -lR
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v3
         with:
           name: debug-build-artifacts
           path: exa-pipelined/target/
