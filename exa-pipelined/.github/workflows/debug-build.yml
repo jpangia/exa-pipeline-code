@@ -8,8 +8,14 @@ on:
 jobs:
   build-dev:
     runs-on: [self-hosted]
+    container: 
+      image: rust:1.90
 
     steps:
       - uses: actions/checkout@v5
+      - name: get versions (test)
+        run: |
+          cargo --version
+          rustup --version
       - name: Build dev
         run: cargo build
