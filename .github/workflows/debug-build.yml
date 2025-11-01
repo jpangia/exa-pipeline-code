@@ -15,8 +15,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: get versions (test)
         run: |
-          cd exa-pipelined
           cargo --version
           rustup --version
       - name: Build dev
-        run: cargo build
+        run: |
+          cd exa-pipelined
+          cargo build
