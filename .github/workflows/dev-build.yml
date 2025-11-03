@@ -35,9 +35,10 @@ jobs:
         with:
           name: debug-build-artifacts
           path: exa-pipelined/target/
+      - run: 
+          cd exa-pipelined
       - name: check contents (test)
         run: |
-          cd exa-pipelined
           pwd
           ls -lR
       # - uses: actions/upload-artifact@v3
