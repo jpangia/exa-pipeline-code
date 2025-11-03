@@ -24,7 +24,7 @@ jobs:
           name: debug-build-artifacts
           path: exa-pipelined/target/
 
-  format-dev:
+  clippy-dev:
     runs-on: [self-hosted]
     container: 
       image: rust:1.90
@@ -38,11 +38,6 @@ jobs:
           path: exa-pipelined/target/
       - run: 
           cd exa-pipelined
-      - name: check contents (test)
+      - name: format code
         run: |
-          pwd
-          ls -lR
-      # - uses: actions/upload-artifact@v3-node20
-      #   with:
-      #     name: debug-build-artifacts
-      #     path: exa-pipelined/target/
+          echo "how do I clippy?"
