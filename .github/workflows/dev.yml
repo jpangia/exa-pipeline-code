@@ -4,6 +4,7 @@ on:
   push:
     branches-ignore: 
       - 'release**'
+      - 'main'
 
 jobs:
   build-dev:
@@ -18,7 +19,7 @@ jobs:
           cd exa-pipelined
           cargo build
           ls -lR
-      - uses: actions/upload-artifact@v3
+      - uses: actions/upload-artifact@v3-node20
         with:
           name: debug-build-artifacts
           path: exa-pipelined/target/
@@ -31,7 +32,7 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v3
+      - uses: actions/download-artifact@v3-node20
         with:
           name: debug-build-artifacts
           path: exa-pipelined/target/
@@ -41,7 +42,7 @@ jobs:
         run: |
           pwd
           ls -lR
-      # - uses: actions/upload-artifact@v3
+      # - uses: actions/upload-artifact@v3-node20
       #   with:
       #     name: debug-build-artifacts
       #     path: exa-pipelined/target/
