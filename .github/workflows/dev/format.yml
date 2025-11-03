@@ -1,0 +1,29 @@
+name: Development Build
+
+on: 
+  push:
+    branches-ignore: 
+      - 'release**'
+
+jobs:
+  format-dev:
+    runs-on: [self-hosted]
+    container: 
+      image: rust:1.90
+    needs: build-dev
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@
+        with:
+          name: debug-build-artifacts
+          path: exa-pipelined/target/
+      - name: check contents (test)
+        run: |
+          cd exa-pipelined
+          pwd
+          ls -lR
+      # - uses: actions/upload-artifact@v3
+      #   with:
+      #     name: debug-build-artifacts
+      #     path: exa-pipelined/target/
