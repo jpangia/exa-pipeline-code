@@ -38,6 +38,6 @@ jobs:
           path: exa-pipelined/target/
       - run: 
           cd exa-pipelined
-      - name: format code
+      - name: lint code
         run: |
-          echo "how do I clippy?"
+          cargo clippy
