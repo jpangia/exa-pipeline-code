@@ -36,8 +36,8 @@ jobs:
         with:
           name: debug-build-artifacts
           path: exa-pipelined/target/
-      - run: 
-          cd exa-pipelined
+      - name: Enter project directory
+        run: cd exa-pipelined
       - name: lint code
         run: |
           cargo clippy
