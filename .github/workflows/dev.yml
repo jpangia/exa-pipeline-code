@@ -27,7 +27,7 @@ jobs:
   clippy-dev:
     runs-on: [self-hosted]
     container: 
-      image: rust:1.90
+      image: jpangia/rust-clippy:1.90
     needs: build-dev
 
     steps:
