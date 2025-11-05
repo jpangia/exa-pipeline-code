@@ -39,4 +39,6 @@ jobs:
       - name: lint code
         run: |
           cd exa-pipelined
+          rustup default
+          rustup component add --toolchain 1.90 clippy
           cargo clippy
