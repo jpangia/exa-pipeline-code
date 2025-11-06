@@ -22,6 +22,10 @@
 #![allow(clippy::upper_case_acronyms)]
 #![allow(clippy::wildcard_imports)]
 
+#![deny(clippy::correctness)]
+#![deny(clippy::perf)]
+
+
 use std::env;
 use std::ffi::{OsStr, OsString};
 use std::io::{self, Write, ErrorKind};
@@ -49,6 +53,12 @@ mod theme;
 fn main() {
     use std::process::exit;
 
+    loop {
+        if 100 > i32::MAX{
+            println!("Nothing wrong here!");
+        }
+        break
+    }
     #[cfg(unix)]
     unsafe {
         libc::signal(libc::SIGPIPE, libc::SIG_DFL);
