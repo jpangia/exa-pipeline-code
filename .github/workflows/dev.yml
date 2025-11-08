@@ -21,25 +21,10 @@ jobs:
           ls -lR
       - uses: actions/upload-artifact@v3-node20
         with:
-          name: debug-build-artifacts
+          name: build-artifacts
           path: exa-pipelined/target/
 
   clippy-dev:
     uses: ./.github/workflows/clippy.yml
     with:
       profile: dev
-      
-  # clippy-dev:
-  #   runs-on: [self-hosted]
-  #   container: 
-  #     image: jpangia/rust-clippy:1.90
-  #   needs: build-dev
-  #   uses: ./.github/workflows/clippy.yml
-
-  #   # steps:
-  #   #   - uses: actions/checkout@v4
-  #   #   - name: why
-  #   #     run: ls -lR
-  #   #   - uses: ./.github/workflows/clippy.yml
-  #   #     with:
-  #   #       profile: dev

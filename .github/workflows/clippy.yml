@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v3-node20
         with:
-          name: debug-build-artifacts
+          name: build-artifacts
           path: exa-pipelined/target/
       - name: lint code
         run: |
