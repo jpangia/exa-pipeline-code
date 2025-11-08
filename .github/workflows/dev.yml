@@ -21,23 +21,11 @@ jobs:
           ls -lR
       - uses: actions/upload-artifact@v3-node20
         with:
-          name: debug-build-artifacts
+          name: build-artifacts
           path: exa-pipelined/target/
 
-  format-dev:
-    runs-on: [self-hosted]
-    container: 
-      image: rust:1.90
+  clippy-dev:
     needs: build-dev
-
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v3-node20
-        with:
-          name: debug-build-artifacts
-          path: exa-pipelined/target/
-      - run: 
-          cd exa-pipelined
-      - name: format code
-        run: |
-          cargo fmt -- --check
+    uses: ./.github/workflows/clippy.yml
+    with:
+      profile: dev

@@ -1,0 +1,30 @@
+name: Release Pipeline
+
+on: 
+  push:
+    branches:
+      - 'release**'
+      - 'main'
+
+jobs:
+  build-release:
+    runs-on: [self-hosted]
+    container: 
+      image: rust:1.90
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build release
+        run: |
+          cd exa-pipelined
+          cargo build --profile=release
+      - uses: actions/upload-artifact@v3-node20
+        with:
+          name: build-artifacts
+          path: exa-pipelined/target/
+
+  clippy-release:
+    needs: build-release
+    uses: ./.github/workflows/clippy.yml
+    with:
+      profile: release

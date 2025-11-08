@@ -27,11 +27,10 @@ TODO:
 - [x] turn each TODO into a draft PR after getting clarification on practices and repo structure
 - [x] get code running
 - [ ] build stages
-- [ ] clippy
+- [x] clippy
 - [ ] rustfmt
 - [ ] Unit tests written
 - [ ] cargo test stage
 - [ ] build deb
-- [ ] provisioning Ansible
 - [ ] integration tests
 - [ ] Last: Enable branch protection rules on `main` and `release-*` branches
