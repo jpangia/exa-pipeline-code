@@ -2,9 +2,10 @@ name: Development Pipeline
 
 on: 
   push:
-    branches: 
-      - 'release**'
-      - 'main'
+    # TODO: test this on a release branch
+    # branches: 
+      # - 'release**'
+      # - 'main'
 
 jobs:
   build-release:
