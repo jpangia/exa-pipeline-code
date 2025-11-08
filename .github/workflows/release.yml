@@ -1,11 +1,9 @@
 name: Release Pipeline
 
 on: 
-  push
-  # push:
-  #   branches-ignore: 
-  #     - 'release**'
-  #     - 'main'
+  push:
+    branches:
+      - feature/*
 
 jobs:
   build-release:
