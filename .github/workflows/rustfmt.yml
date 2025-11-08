@@ -9,10 +9,6 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v3-node20
-        with:
-          name: build-artifacts
-          path: exa-pipelined/target/
       - run: 
           cd exa-pipelined
       - name: format code
