@@ -64,6 +64,9 @@ fn main() {
     if let Err(e) = ansi_term::enable_ansi_support() {
         warn!("Failed to enable ANSI support: {}", e);
     }
+    
+    let really_long_identifier_supercalifrajulistic_expialidocious = String::from("supercalifrajulistic_expialidocious");
+    println!("this is a really long identifier: {}", really_long_identifier_supercalifrajulistic_expialidocious);
 
     let args: Vec<_> = env::args_os().skip(1).collect();
     match Options::parse(args.iter().map(std::convert::AsRef::as_ref), &LiveVars) {
