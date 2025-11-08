@@ -7,7 +7,11 @@ on:
       - 'main'
 
 jobs:
+  format-dev:
+    uses: ./.github/workflows/rustfmt.yml
+    
   build-dev:
+    needs: format-dev
     uses: ./.github/workflows/build.yml
     with:
       profile: dev

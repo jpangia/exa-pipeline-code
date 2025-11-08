@@ -1,0 +1,20 @@
+on: 
+  workflow_call
+
+jobs:
+  run-rustfmt:
+    runs-on: [self-hosted]
+    container: 
+      image: rust:1.90
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v3-node20
+        with:
+          name: debug-build-artifacts
+          path: exa-pipelined/target/
+      - run: 
+          cd exa-pipelined
+      - name: format code
+        run: |
+          cargo fmt -- --check
