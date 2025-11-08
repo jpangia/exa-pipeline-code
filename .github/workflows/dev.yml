@@ -8,7 +8,7 @@ on:
 
 jobs:
   build-dev:
-    uses: ./github/workflows/build.yml
+    uses: ./.github/workflows/build.yml
     with:
       profile: dev
 
