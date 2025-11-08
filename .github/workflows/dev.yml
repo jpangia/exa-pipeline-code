@@ -24,6 +24,8 @@ jobs:
           name: debug-build-artifacts
           path: exa-pipelined/target/
 
+  # clippy-dev:
+  #   uses: ./.github/workflows/clippy.yml
   clippy-dev:
     runs-on: [self-hosted]
     container: 
@@ -32,6 +34,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+      - name: why
+        run: ls -lR
       - uses: ./.github/workflows/clippy.yml
         with:
           profile: dev
