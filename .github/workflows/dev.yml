@@ -31,12 +31,6 @@ jobs:
     needs: build-dev
 
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v3-node20
+      - uses: ./clippy.yml
         with:
-          name: debug-build-artifacts
-          path: exa-pipelined/target/
-      - name: lint code
-        run: |
-          cd exa-pipelined
-          cargo clippy
+          profile: dev
