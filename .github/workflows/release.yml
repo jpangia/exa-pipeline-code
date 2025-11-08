@@ -3,7 +3,7 @@ name: Release Pipeline
 on: 
   push:
     branches:
-      - feature/*
+      - 'feature/*'
 
 jobs:
   build-release:
