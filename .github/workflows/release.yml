@@ -2,9 +2,9 @@ name: Release Pipeline
 
 on: 
   push:
-    # TODO: change this to 'release/**', 'main'
     branches:
-      - 'feature/*'
+      - 'release**'
+      - 'main'
 
 jobs:
   build-release:
