@@ -31,6 +31,7 @@ jobs:
     needs: build-dev
 
     steps:
+      - uses: actions/checkout@v4
       - uses: ./.github/workflows/clippy.yml
         with:
           profile: dev
