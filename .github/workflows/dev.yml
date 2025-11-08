@@ -36,6 +36,6 @@ jobs:
       - uses: actions/checkout@v4
       - name: why
         run: ls -lR
-      - uses: ./.github/workflows/clippy.yml
+      - uses: ./exa-pipelined.github/workflows/clippy.yml
         with:
           profile: dev
