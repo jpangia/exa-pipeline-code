@@ -1,3 +1,7 @@
+# defining format parameters
+# most of these are default values, but we include them
+# to make the style explicit
+
 disable_all_formatting = false
 
 fn_params_layout = "Tall"
