@@ -1,10 +1,11 @@
-name: Development Pipeline
+name: Release Pipeline
 
 on: 
-  push:
-    branches-ignore: 
-      - 'release**'
-      - 'main'
+  push
+  # push:
+  #   branches-ignore: 
+  #     - 'release**'
+  #     - 'main'
 
 jobs:
   build-release:
