@@ -7,13 +7,11 @@ use std::fmt;
 use crate::options::flags;
 use crate::options::parser::MatchedFlags;
 
-
 #[derive(PartialEq, Eq, Debug, Copy, Clone)]
 pub struct VersionString;
 // There were options here once, but there aren’t anymore!
 
 impl VersionString {
-
     /// Determines how to show the version, if at all, based on the user’s
     /// command-line arguments. This one works backwards from the other
     /// ‘deduce’ functions, returning Err if help needs to be shown.
@@ -22,8 +20,7 @@ impl VersionString {
     pub fn deduce(matches: &MatchedFlags<'_>) -> Option<Self> {
         if matches.count(&flags::VERSION) > 0 {
             Some(Self)
-        }
-        else {
+        } else {
             None
         }
     }
@@ -35,7 +32,6 @@ impl fmt::Display for VersionString {
     }
 }
 
-
 #[cfg(test)]
 mod test {
     use crate::options::{Options, OptionsResult};
@@ -43,14 +39,14 @@ mod test {
 
     #[test]
     fn version() {
-        let args = vec![ OsStr::new("--version") ];
+        let args = vec![OsStr::new("--version")];
         let opts = Options::parse(args, &None);
         assert!(matches!(opts, OptionsResult::Version(_)));
     }
 
     #[test]
     fn version_with_file() {
-        let args = vec![ OsStr::new("--version"), OsStr::new("me") ];
+        let args = vec![OsStr::new("--version"), OsStr::new("me")];
         let opts = Options::parse(args, &None);
         assert!(matches!(opts, OptionsResult::Version(_)));
     }

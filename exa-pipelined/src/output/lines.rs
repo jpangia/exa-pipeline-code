@@ -2,12 +2,11 @@ use std::io::{self, Write};
 
 use ansi_term::ANSIStrings;
 
-use crate::fs::File;
 use crate::fs::filter::FileFilter;
+use crate::fs::File;
 use crate::output::cell::TextCellContents;
-use crate::output::file_name::{Options as FileStyle};
+use crate::output::file_name::Options as FileStyle;
 use crate::theme::Theme;
-
 
 /// The lines view literally just displays each file, line-by-line.
 pub struct Render<'a> {
@@ -29,9 +28,6 @@ impl<'a> Render<'a> {
     }
 
     fn render_file<'f>(&self, file: &'f File<'a>) -> TextCellContents {
-        self.file_style
-            .for_file(file, self.theme)
-            .with_link_paths()
-            .paint()
+        self.file_style.for_file(file, self.theme).with_link_paths().paint()
     }
 }
