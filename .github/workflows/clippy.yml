@@ -13,7 +13,7 @@ jobs:
       image: jpangia/rust-clippy:1.90
 
     steps:
-      # - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
       - uses: actions/download-artifact@v3-node20
         with:
           name: debug-build-artifacts
