@@ -1,0 +1,15 @@
+on: 
+  workflow_call
+
+jobs:
+  run-rustfmt:
+    runs-on: [self-hosted]
+    container: 
+      image: jpangia/rust-fmt:1.90
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: format code
+        run: |
+          cd exa-pipelined
+          cargo fmt -- --check

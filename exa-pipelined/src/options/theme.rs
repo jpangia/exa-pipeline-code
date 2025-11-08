@@ -1,7 +1,6 @@
-use crate::options::{flags, vars, Vars, OptionsError};
 use crate::options::parser::MatchedFlags;
-use crate::theme::{Options, UseColours, ColourScale, Definitions};
-
+use crate::options::{flags, vars, OptionsError, Vars};
+use crate::theme::{ColourScale, Definitions, Options, UseColours};
 
 impl Options {
     pub fn deduce<V: Vars>(matches: &MatchedFlags<'_>, vars: &V) -> Result<Self, OptionsError> {
@@ -9,16 +8,18 @@ impl Options {
         let colour_scale = ColourScale::deduce(matches)?;
 
         let definitions = if use_colours == UseColours::Never {
-                Definitions::default()
-            }
-            else {
-                Definitions::deduce(vars)
-            };
+            Definitions::default()
+        } else {
+            Definitions::deduce(vars)
+        };
 
-        Ok(Self { use_colours, colour_scale, definitions })
+        Ok(Self {
+            use_colours,
+            colour_scale,
+            definitions,
+        })
     }
 }
-
 
 impl UseColours {
     fn deduce<V: Vars>(matches: &MatchedFlags<'_>, vars: &V) -> Result<Self, OptionsError> {
@@ -28,59 +29,54 @@ impl UseColours {
         };
 
         let word = match matches.get_where(|f| f.matches(&flags::COLOR) || f.matches(&flags::COLOUR))? {
-            Some(w)  => w,
+            Some(w) => w,
             None => return Ok(default_value),
         };
 
         if word == "always" {
             Ok(Self::Always)
-        }
-        else if word == "auto" || word == "automatic" {
+        } else if word == "auto" || word == "automatic" {
             Ok(Self::Automatic)
-        }
-        else if word == "never" {
+        } else if word == "never" {
             Ok(Self::Never)
-        }
-        else {
+        } else {
             Err(OptionsError::BadArgument(&flags::COLOR, word.into()))
         }
     }
 }
 
-
 impl ColourScale {
     fn deduce(matches: &MatchedFlags<'_>) -> Result<Self, OptionsError> {
-        if matches.has_where(|f| f.matches(&flags::COLOR_SCALE) || f.matches(&flags::COLOUR_SCALE))?.is_some() {
+        if matches
+            .has_where(|f| f.matches(&flags::COLOR_SCALE) || f.matches(&flags::COLOUR_SCALE))?
+            .is_some()
+        {
             Ok(Self::Gradient)
-        }
-        else {
+        } else {
             Ok(Self::Fixed)
         }
     }
 }
 
-
 impl Definitions {
     fn deduce<V: Vars>(vars: &V) -> Self {
-        let ls =  vars.get(vars::LS_COLORS) .map(|e| e.to_string_lossy().to_string());
+        let ls = vars.get(vars::LS_COLORS).map(|e| e.to_string_lossy().to_string());
         let exa = vars.get(vars::EXA_COLORS).map(|e| e.to_string_lossy().to_string());
         Self { ls, exa }
     }
 }
 
-
 #[cfg(test)]
 mod terminal_test {
     use super::*;
-    use std::ffi::OsString;
     use crate::options::flags;
-    use crate::options::parser::{Flag, Arg};
+    use crate::options::parser::{Arg, Flag};
+    use std::ffi::OsString;
 
     use crate::options::test::parse_for_test;
     use crate::options::test::Strictnesses::*;
 
-    static TEST_ARGS: &[&Arg] = &[ &flags::COLOR,       &flags::COLOUR,
-                                   &flags::COLOR_SCALE, &flags::COLOUR_SCALE, ];
+    static TEST_ARGS: &[&Arg] = &[&flags::COLOR, &flags::COLOUR, &flags::COLOR_SCALE, &flags::COLOUR_SCALE];
 
     macro_rules! test {
         ($name:ident:  $type:ident <- $inputs:expr;  $stricts:expr => $result:expr) => {
@@ -96,7 +92,9 @@ mod terminal_test {
             #[test]
             fn $name() {
                 let env = $env;
-                for result in parse_for_test($inputs.as_ref(), TEST_ARGS, $stricts, |mf| $type::deduce(mf, &env)) {
+                for result in parse_for_test($inputs.as_ref(), TEST_ARGS, $stricts, |mf| {
+                    $type::deduce(mf, &env)
+                }) {
                     assert_eq!(result, $result);
                 }
             }
@@ -115,7 +113,9 @@ mod terminal_test {
             #[test]
             fn $name() {
                 let env = $env;
-                for result in parse_for_test($inputs.as_ref(), TEST_ARGS, $stricts, |mf| $type::deduce(mf, &env)) {
+                for result in parse_for_test($inputs.as_ref(), TEST_ARGS, $stricts, |mf| {
+                    $type::deduce(mf, &env)
+                }) {
                     assert_eq!(result.unwrap_err(), $result);
                 }
             }
@@ -148,22 +148,17 @@ mod terminal_test {
     // Test impl that just returns the value it has.
     impl Vars for MockVars {
         fn get(&self, name: &'static str) -> Option<OsString> {
-            if name == vars::LS_COLORS && ! self.ls.is_empty() {
+            if name == vars::LS_COLORS && !self.ls.is_empty() {
                 Some(OsString::from(self.ls.clone()))
-            }
-            else if name == vars::EXA_COLORS && ! self.exa.is_empty() {
+            } else if name == vars::EXA_COLORS && !self.exa.is_empty() {
                 Some(OsString::from(self.exa.clone()))
-            }
-            else if name == vars::NO_COLOR && ! self.no_color.is_empty() {
+            } else if name == vars::NO_COLOR && !self.no_color.is_empty() {
                 Some(OsString::from(self.no_color.clone()))
-            }
-            else {
+            } else {
                 None
             }
         }
     }
-
-
 
     // Default
     test!(empty:         UseColours <- [], MockVars::empty();                     Both => Ok(UseColours::Automatic));

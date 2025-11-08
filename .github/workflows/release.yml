@@ -7,7 +7,11 @@ on:
       - 'main'
 
 jobs:
+  format-release:
+    uses: ./.github/workflows/rustfmt.yml
+    
   build-release:
+    needs: format-release
     uses: ./.github/workflows/build.yml
     with:
       profile: release
