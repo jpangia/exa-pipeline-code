@@ -25,6 +25,7 @@ jobs:
           path: exa-pipelined/target/
 
   clippy-dev:
+    needs: build-dev
     uses: ./.github/workflows/clippy.yml
     with:
       profile: dev
