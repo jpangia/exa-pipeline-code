@@ -8,7 +8,7 @@ on:
 
 
 jobs:
-  build-release:
+  build:
     runs-on: [self-hosted]
     container: 
       image: rust:1.90
