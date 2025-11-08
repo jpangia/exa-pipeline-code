@@ -31,6 +31,6 @@ jobs:
     needs: build-dev
 
     steps:
-      - uses: ./clippy.yml
+      - uses: ./.github/workflows/clippy.yml
         with:
           profile: dev
