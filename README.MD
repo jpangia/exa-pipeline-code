@@ -32,6 +32,5 @@ TODO:
 - [ ] Unit tests written
 - [ ] cargo test stage
 - [ ] build deb
-- [ ] provisioning Ansible
 - [ ] integration tests
 - [ ] Last: Enable branch protection rules on `main` and `release-*` branches
