@@ -60,6 +60,9 @@ fn main() {
     if let Err(e) = ansi_term::enable_ansi_support() {
         warn!("Failed to enable ANSI support: {}", e);
     }
+    
+    let really_long_identifier_supercalifrajulistic_expialidocious = String::from("supercalifrajulistic_expialidocious");
+    println!("this is a really long identifier: {}", really_long_identifier_supercalifrajulistic_expialidocious);
 
     let really_long_identifier_supercalifrajulistic_expialidocious =
         String::from("supercalifrajulistic_expialidocious");
