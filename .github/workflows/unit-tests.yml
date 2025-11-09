@@ -1,26 +1,16 @@
-name: Unit tests
-
 on:
-  push:
-    branches: [ master ]
-    paths:
-      - '.github/workflows/*'
-      - 'src/**'
-      - 'Cargo.*'
-      - build.rs
-  pull_request:
-    branches: [ master ]
-    paths:
-      - '.github/workflows/*'
-      - 'src/**'
-      - 'Cargo.*'
-      - build.rs
+  workflow_call:
+    inputs:
+      profile: 
+        required: false
+        default: dev
+        type: string
 
 env:
   CARGO_TERM_COLOR: always
 
 jobs:
-  unit-tests:
+  run-unit-tests:
     runs-on: [self-hosted]
     container: ${{ matrix.os }}
 
@@ -28,12 +18,16 @@ jobs:
 
     strategy:
       matrix:
-        os: [ubuntu-latest, macos-latest] # 
-        rust: [1.66.1, stable, beta, nightly]
+        os: [ubuntu, debian, archlinux]
+        rust: [1.90.0, stable, beta, nightly]
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
+      - uses: actions/download-artifact@v3-node20
+        with:
+          name: build-artifacts
+          path: exa-pipelined/target/
 
       - name: Install Rust toolchain
         uses: dtolnay/rust-toolchain@v1
@@ -44,4 +38,4 @@ jobs:
         run: cargo install cargo-hack@0.5.27
 
       - name: Run unit tests
-        run: cargo hack test --feature-powerset
+        run: cargo hack test --feature-powerset --profile=${{ inputs.profile }}
