@@ -10,16 +10,14 @@ env:
   CARGO_TERM_COLOR: always
 
 jobs:
+  # TODO: investigate per-job conditions
   run-unit-tests:
     runs-on: [self-hosted]
-    container: ${{ matrix.os }}
-
-    continue-on-error: ${{ matrix.rust == 'nightly' }}
+    container: jpangia/${{ matrix.os }}:1.90
 
     strategy:
       matrix:
         os: [ubuntu, debian, archlinux]
-        rust: [1.90.0, stable, beta, nightly]
 
     steps:
       - name: Checkout repository
@@ -29,13 +27,7 @@ jobs:
           name: build-artifacts
           path: exa-pipelined/target/
 
-      - name: Install Rust toolchain
-        uses: dtolnay/rust-toolchain@v1
-        with:
-          toolchain: ${{ matrix.rust }}
-
-      - name: Install cargo-hack
-        run: cargo install cargo-hack@0.5.27
-
       - name: Run unit tests
-        run: cargo hack test --feature-powerset --profile=${{ inputs.profile }}
+        run: |
+          cd exa-pipelined
+          cargo hack test --feature-powerset --profile=${{ inputs.profile }}
