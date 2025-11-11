@@ -1,7 +1,7 @@
 FROM archlinux:latest
 
-# install gcc
-RUN ["pacman", "-Sy", "--noconfirm", "gcc"]
+# install dependencies
+RUN ["pacman", "-Sy", "--noconfirm", "base-devel"]
 
 # install rustup
 RUN curl https://sh.rustup.rs -sSf | sh -s -- -y --target=1.90

@@ -1,8 +1,8 @@
 FROM ubuntu:latest
 
-# install gcc
+# install dependencies
 RUN ["apt", "update"]
-RUN ["apt", "install", "-y", "gcc", "curl"]
+RUN ["apt", "install", "-y", "build-essential", "curl"]
 
 # install rustup
 RUN curl https://sh.rustup.rs -sSf | sh -s -- -y --target=1.90
