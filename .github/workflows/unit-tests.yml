@@ -1,0 +1,33 @@
+on:
+  workflow_call:
+    inputs:
+      profile: 
+        required: false
+        default: dev
+        type: string
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  # TODO: investigate per-job conditions
+  run-unit-tests:
+    runs-on: [self-hosted]
+    container: jpangia/${{ matrix.os }}:1.90
+
+    strategy:
+      matrix:
+        os: [ubuntu-rust, debian-rust, arch-rust]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - uses: actions/download-artifact@v3-node20
+        with:
+          name: build-artifacts
+          path: exa-pipelined/target/
+
+      - name: Run unit tests
+        run: |
+          cd exa-pipelined
+          cargo hack test --feature-powerset --profile=${{ inputs.profile }}

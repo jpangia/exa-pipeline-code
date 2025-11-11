@@ -26,10 +26,10 @@ Just me ([@jpangia](https://github.ncsu.edu/jpangia))
 TODO:
 - [x] turn each TODO into a draft PR after getting clarification on practices and repo structure
 - [x] get code running
-- [ ] build stages
+- [x] build stages
 - [x] clippy
-- [ ] rustfmt
-- [ ] Unit tests written
+- [x] rustfmt
+- [x] Unit tests written
 - [ ] cargo test stage
 - [ ] build deb
 - [ ] integration tests
