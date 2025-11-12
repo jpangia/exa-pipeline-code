@@ -9,7 +9,8 @@ Team: me ([@jpangia](https://github.ncsu.edu/jpangia))
 - [rustfmt style checker](https://github.ncsu.edu/jpangia/exa-pipeline-code/pull/13)
   - [fault injection](https://github.ncsu.edu/jpangia/exa-pipeline-code/pull/13/commits/795e1ec6c8af10382952c49084ab5c20602a6539)
 - [unit testing stage](https://github.ncsu.edu/jpangia/exa-pipeline-code/pull/15) (WIP)
-  - fault injection (TODO)
+  - [injected fault](https://github.ncsu.edu/jpangia/exa-pipeline-code/commit/7e2071dbb66b53aa294ac61746eeafd2634a4519)
+  - [fixed fault](https://github.ncsu.edu/jpangia/exa-pipeline-code/commit/5b1db466aa01209c834fd2281020762c5d306e24)
 
 ## Next Steps
 - test prod unit tests
@@ -27,4 +28,4 @@ Also, I spent 1-2 hours trying to debug why my release pipeline workflows weren'
 Once I understood Reusable Workflows, I was able to use them effectively to easily write dev and release version of pipeline jobs.
 
 ### What to do Differently
-I need to pay more attention to UI details. Like with the lost 1-2, I cause myself problems by missing details.
+I need to pay more attention to UI details. Like with the lost 1-2 hours, I cause myself problems by missing details.
