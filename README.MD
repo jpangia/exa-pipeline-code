@@ -18,7 +18,7 @@ Just me ([@jpangia](https://github.ncsu.edu/jpangia))
 
 ## Key Deadlines
 - [x] Proposal due        Oct 28, 11:59PM AOE
-- [ ] Status Report 1     Nov 11, 11:59PM AOE
+- [x] Status Report 1     Nov 11, 11:59PM AOE
 - [ ] Status Report 2     Nov 18, 11:59PM AOE
 - [ ] Project due         Dec 2, 11:59PM AOE
 
@@ -30,7 +30,7 @@ TODO:
 - [x] clippy
 - [x] rustfmt
 - [x] Unit tests written
-- [ ] cargo test stage
+- [x] cargo test stage
 - [ ] build deb
 - [ ] integration tests
 - [ ] Last: Enable branch protection rules on `main` and `release-*` branches
