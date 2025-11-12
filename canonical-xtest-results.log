@@ -1,0 +1,893 @@
+
+   ./xtests/attributes.toml
+ ✔ [1m‘exa -@lT’[0m produces a tree view with metadata and attribute entries
+ ✔ [1m‘exa -@T’[0m produces a tree view with attribute entries
+ ✔ [1m‘exa -@T’[0m with file arguments produces a tree view with attribute entries
+ ✔ [1m‘exa -@T’[0m produces a tree view with attribute entries of symlinks
+ ✔ [1m‘exa -@T’[0m displays an inaccessible directory with errors
+   5/5 successful
+
+   ./xtests/colour-term.toml
+ ✔ [1m‘exa -l --colour=always’[0m always uses colours for metadata
+ ✔ [1m‘exa -l --colour=never’[0m never uses colours for metadata
+ ✔ [1m‘exa -l --colour=automatic’[0m uses colours dependently for metadata
+ ✘ [1m‘exa --colour=never’[0m never uses colours for file names
+   ✔ command was executed
+   ✔ status code matches
+   ✘ stdout did not match the file
+     Difference between expected and got:
+    +ansi: [\\u{1b}[34mblue\\u{1b}[0m]
+    +ascii: hello
+    +backspace: [\\u{8}]
+    +bell: [\\u{7}]
+    +emoji: [\u{1f192}]
+    +escape: [\\u{1b}]
+    +form-feed: [\\u{c}]
+    +invalid-utf8-1: [\u{fffd}]
+    +invalid-utf8-2: [\u{fffd}(]
+    +invalid-utf8-3: [\u{fffd}(]
+    +invalid-utf8-4: [\u{fffd}(\u{fffd}(]
+    +links
+    +new-line-dir: [\\n]
+    +new-line: [\\n]
+    +return: [\\r]
+    +tab: [\\t]
+    +utf-8: p\u{e2}t\u{e9}
+    +vertical-tab: [\\u{b}]
+    -ansi: [\\u{1b}[34mblue\\u{1b}[0m]  form-feed: [\\u{c}]      new-line-dir: [\\n]
+    -ascii: hello                     invalid-utf8-1: [\u{fffd}]     new-line: [\\n]
+    -backspace: [\\u{8}]               invalid-utf8-2: [\u{fffd}(]    return: [\\r]
+    -bell: [\\u{7}]                    invalid-utf8-3: [\u{fffd}(]    tab: [\\t]
+    -emoji: [\u{1f192}]                      invalid-utf8-4: [\u{fffd}(\u{fffd}(]  utf-8: p\u{e2}t\u{e9}
+    -escape: [\\u{1b}]                 links                   vertical-tab: [\\u{b}]
+     
+   ✔ stderr is empty
+ ✔ [1m‘exa --colour=never’[0m never uses colours for files based on their extensions
+ ✔ [1m‘exa -T --colour=never’[0m never uses colours for punctuation and symlink targets
+   5/6 successful
+
+   ./xtests/debug-logging.toml
+ ✔ [1m‘EXA_DEBUG=1 exa’[0m produces debug output
+ ✔ [1m‘EXA_DEBUG=trace exa’[0m produces trace-level debug output
+   2/2 successful
+
+   ./xtests/details-view-dates.toml
+ ✔ [1m‘exa -lh’[0m produces a table using the modified time field
+ ✔ [1m‘exa -lh --time=modified’[0m produces a table using the modified time field
+ ✔ [1m‘exa -lh --time=accessed’[0m produces a table using the accessed time field
+ ✘ [1m‘exa -l’[0m handles dates far past and future dates
+   ✔ command was executed
+   ✔ status code matches
+   ✘ stdout did not match the file
+     Difference between expected and got:
+     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m \u{1b}[34m 1 Jan  2300\u{1b}[0m beyond-the-future
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m \u{1b}[34m30 May  2244\u{1b}[0m the-distant-past
+    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m \u{1b}[34m 1 Jan  1700\u{1b}[0m the-distant-past
+     
+   ✔ stderr is empty
+ ✔ [1m‘exa -l --time-style=long-iso’[0m produces a table using the long-iso date format
+ ✔ [1m‘exa -l --time-style=full-iso’[0m produces a table using the full-iso date format
+ ✔ [1m‘exa -l --time-style=iso’[0m produces a table using the iso date format
+ ✔ [1m‘exa -l’[0m using a locale with 4-character-long month abbreviations ([1m‘ja_JP’[0m) sizes the date column correctly
+ ✔ [1m‘exa -l’[0m using a locale with 5-character-long month abbreviations ([1m‘fr_FR’[0m) sizes the date column correctly
+ ✔ [1m‘exa -l’[0m using a locale ([1m‘fr_FR’[0m) display dates of the current year with localized month name
+   9/10 successful
+
+   ./xtests/details-view-filesizes.toml
+ ✔ [1m‘exa -lb’[0m produces a details table with binary file sizes
+ ✔ [1m‘exa -lB’[0m produces a details table with bytes file sizes
+ ✔ [1m‘exa -lhb’[0m produces a details table with a header and binary file sizes
+ ✔ [1m‘exa -lhB’[0m produces a details table with a header and bytes file sizes
+ ✔ [1m‘exa -l --color-scale’[0m (US spelling) produces a details table using a file size colour scale
+ ✔ [1m‘exa -l --colour-scale’[0m (UK spelling) produces a details table using a file size colour scale
+ ✔ [1m‘exa -l --colour-scale --binary’[0m produces a details table using a file size colour scale and binary sizes
+ ✔ [1m‘exa -l --colour-scale --bytes’[0m produces a details table using a file size colour scale and byte sizes
+ ✔ [1m‘exa -l’[0m produces a details table with major and minor device IDs
+   9/9 successful
+
+   ./xtests/details-view-passwd.toml
+ ✔ [1m‘exa -lgh’[0m produces a tree view with attribute entries
+   1/1 successful
+
+   ./xtests/details-view-permissions.toml
+ ✔ [1m‘exa -lghR’[0m (not as the user) produces a tree view with attribute entries
+ ✔ [1m‘exa -lghR’[0m (as the user) produces a tree view with attribute entries
+   2/2 successful
+
+   ./xtests/details-view.toml
+ ✔ [1m‘exa -l’[0m produces a details table
+ ✔ [1m‘exa -lh’[0m produces a details table with a header
+ ✔ [1m‘exa -lh’[0m with an empty directory skips the header
+ ✔ [1m‘exa -l’[0m handles file kinds
+ ✔ [1m‘exa -lF’[0m handles and classifies file kinds
+ ✔ [1m‘exa -lF’[0m handles and classifies symlink kinds
+   6/6 successful
+
+   ./xtests/dotfiles.toml
+ ✔ [1m‘exa’[0m does not show hidden files (in grid view)
+ ✔ [1m‘exa -a’[0m shows hidden files (in grid view)
+ ✔ [1m‘exa -aa’[0m shows hidden files, ., and .. (in grid view)
+ ✔ [1m‘exa -l’[0m does not show hidden files (in details view)
+ ✔ [1m‘exa -la’[0m shows hidden files (in details view)
+ ✔ [1m‘exa -laa’[0m shows hidden files, ., and .. (in details view)
+   6/6 successful
+
+   ./xtests/errors.toml
+ ✔ [1m‘exa --aoeu’[0m displays an error
+ ✔ [1m‘exa -Taa’[0m displays an error
+ ✔ [1m‘exa -ltr’[0m offers a suggestion
+ ✔ [1m‘exa -lt’[0m offers a suggestion
+ ✔ [1m‘COLUMNS=999... exa’[0m shows an error about the number size
+ ✔ [1m‘COLUMNS=abcdef exa’[0m shows an error about invalid digits
+ ✔ [1m‘EXA_GRID_ROWS=999... exa -lG’[0m shows an error about the number size
+ ✔ [1m‘EXA_GRID_ROWS=abcdef exa -lG’[0m shows an error about invalid digits
+ ✔ [1m‘EXA_ICON_SPACING=999... exa --icons’[0m shows an error about the number size
+ ✔ [1m‘EXA_ICON_SPACING=abcdef exa --icons’[0m shows an error about invalid digits
+ ✔ [1m‘exa -TL999...’[0m shows an error about the number size
+ ✔ [1m‘exa -TLabcdef’[0m shows an error about invalid digits
+   12/12 successful
+
+   ./xtests/git-ignore.toml
+ ✔ [1m‘exa --git-ignore’[0m skips Git-ignored files
+ ✔ [1m‘exa --git-ignore -1’[0m skips Git-ignored files
+ ✔ [1m‘exa --git-ignore -l’[0m skips Git-ignored files
+ ✔ [1m‘exa --git-ignore -lG’[0m skips Git-ignored files
+ ✔ [1m‘exa --git-ignore -lR’[0m skips Git-ignored files
+ ✔ [1m‘exa --git-ignore -lT’[0m skips Git-ignored files
+ ✔ [1m‘exa --git-ignore -T’[0m skips Git-ignored files
+ ✔ [1m‘exa --git-ignore -lR’[0m skips Git-ignored files in subfolders
+ ✔ [1m‘exa --git-ignore -lT’[0m skips Git-ignored files in subfolders
+ ✔ [1m‘exa --git-ignore -T’[0m skips Git-ignored files in subfolders
+   10/10 successful
+
+   ./xtests/git.toml
+ ✔ [1m‘exa --git -l’[0m shows a Git status column
+ ✔ [1m‘exa --git -lR’[0m shows a Git status column in every table
+ ✔ [1m‘exa --git -lT’[0m shows a Git status column alongside the tree
+ ✔ [1m‘exa --git -l’[0m with a directory argument shows the combined Git status column
+ ✔ [1m‘exa --git -l’[0m shows a Git status column containing new files
+ ✔ [1m‘exa --git -l’[0m shows a Git status column containing modified files
+ ✔ [1m‘exa --git -l’[0m shows a Git status column containing multiple statuses
+ ✔ [1m‘exa --git -lGd’[0m with file arguments shows a Git status column
+ ✔ [1m‘exa --git -l’[0m shows a Git status column with ignored statuses
+ ✔ [1m‘exa --git -lR’[0m shows a Git status column in every table, handling ignored files and nested repositories
+ ✔ [1m‘exa --git -lT’[0m shows a Git status column alongside the tree, handling ignored files and nested repositories
+ ✔ [1m‘exa --git -l’[0m with a directory argument shows ignored flags inside a directory
+ ✔ [1m‘exa --git -l’[0m with an ignored directory argument flags the contents as ignored
+ ✔ [1m‘exa --git -l --list-dirs’[0m with a directory argument doesn’t flag it as ignored if only the content is
+ ✔ [1m‘exa --git -l’[0m with a nested repository argument uses the sub-repository rules
+ ✔ [1m‘exa --git -l’[0m with multiple directory arguments still gets the flags correct
+ ✔ [1m‘exa --git -l’[0m handles broken symlinks in Git repositories
+ ✔ [1m‘exa --git -l’[0m handles non UTF8 file in Git repositories
+ ✔ [1m‘exa --git -l’[0m shows a Git status column for multiple repositories
+ ✔ [1m‘exa --git -l’[0m shows a Git status column for multiple repositories across multiple directories
+ ✔ [1m‘exa --git -l’[0m shows a Git status column for multiple repositories across multiple directories 2
+ ✔ [1m‘exa --git -l’[0m shows an empty status for no repository
+ ✔ [1m‘exa --git -lG’[0m shows an empty status for no repository
+   23/23 successful
+
+   ./xtests/grid-details-view.toml
+ ✔ [1m‘COLUMNS=40 exa -lG’[0m produces a grid with details of 1 column
+ ✔ [1m‘COLUMNS=80 exa -lG’[0m produces a grid with details of 1 column
+ ✔ [1m‘COLUMNS=120 exa -lG’[0m produces a grid with details of 2 columns
+ ✔ [1m‘COLUMNS=160 exa -lG’[0m produces a grid with details of 3 columns
+ ✔ [1m‘COLUMNS=200 exa -lG’[0m produces a grid with details of 4 columns
+ ✔ [1m‘COLUMNS=100 exa -lG’[0m with file arguments produces a grid with details of 1 column, with full paths
+ ✔ [1m‘COLUMNS=150 exa -lG’[0m with file arguments produces a grid with details of 2 columns, with full paths
+ ✔ [1m‘COLUMNS=200 exa -lG’[0m with file arguments produces a grid with details of 3 columns, with full paths
+ ✔ [1m‘COLUMNS=200 exa -lGh’[0m with one file don’t produce extra columns even if there place for more
+ ✔ [1m‘COLUMNS=200 exa -lGh’[0m with several files don’t produce extra columns even if there place for more
+ ✔ [1m‘COLUMNS=200 EXA_GRID_ROWS=2 exa -lG’[0m with three files produces a grid details of 1 column
+ ✔ [1m‘COLUMNS=200 EXA_GRID_ROWS=5 exa -lG’[0m with 15 files produces a grid details of 3 columns
+ ✔ [1m‘COLUMNS=200 EXA_GRID_ROWS=6 exa -lG’[0m with 15 files produces a grid details of 1 column
+   13/13 successful
+
+   ./xtests/grid-view.toml
+ ✘ [1m‘exa’[0m produces a grid of file names
+   ✔ command was executed
+   ✔ status code matches
+   ✘ stdout did not match the file
+     Difference between expected and got:
+    +ansi: [\u{1b}[31m\\u{1b}\u{1b}[0m[34mblue\u{1b}[31m\\u{1b}\u{1b}[0m[0m]
+    +ascii: hello
+    +backspace: [\u{1b}[31m\\u{8}\u{1b}[0m]
+    +bell: [\u{1b}[31m\\u{7}\u{1b}[0m]
+    +emoji: [\u{1f192}]
+    +escape: [\u{1b}[31m\\u{1b}\u{1b}[0m]
+    +form-feed: [\u{1b}[31m\\u{c}\u{1b}[0m]
+    +invalid-utf8-1: [\u{fffd}]
+    +invalid-utf8-2: [\u{fffd}(]
+    +invalid-utf8-3: [\u{fffd}(]
+    +invalid-utf8-4: [\u{fffd}(\u{fffd}(]
+    +\u{1b}[1;34mlinks\u{1b}[0m
+    +\u{1b}[1;34mnew-line-dir: [\u{1b}[0m\u{1b}[31m\\n\u{1b}[1;34m]\u{1b}[0m
+    +new-line: [\u{1b}[31m\\n\u{1b}[0m]
+    +return: [\u{1b}[31m\\r\u{1b}[0m]
+    +tab: [\u{1b}[31m\\t\u{1b}[0m]
+    +utf-8: p\u{e2}t\u{e9}
+    +vertical-tab: [\u{1b}[31m\\u{b}\u{1b}[0m]
+    -ansi: [\u{1b}[31m\\u{1b}\u{1b}[0m[34mblue\u{1b}[31m\\u{1b}\u{1b}[0m[0m]  form-feed: [\u{1b}[31m\\u{c}\u{1b}[0m]      \u{1b}[1;34mnew-line-dir: [\u{1b}[0m\u{1b}[31m\\n\u{1b}[1;34m]\u{1b}[0m
+    -ascii: hello                     invalid-utf8-1: [\u{fffd}]     new-line: [\u{1b}[31m\\n\u{1b}[0m]
+    -backspace: [\u{1b}[31m\\u{8}\u{1b}[0m]               invalid-utf8-2: [\u{fffd}(]    return: [\u{1b}[31m\\r\u{1b}[0m]
+    -bell: [\u{1b}[31m\\u{7}\u{1b}[0m]                    invalid-utf8-3: [\u{fffd}(]    tab: [\u{1b}[31m\\t\u{1b}[0m]
+    -emoji: [\u{1f192}]                      invalid-utf8-4: [\u{fffd}(\u{fffd}(]  utf-8: p\u{e2}t\u{e9}
+    -escape: [\u{1b}[31m\\u{1b}\u{1b}[0m]                 \u{1b}[1;34mlinks\u{1b}[0m                   vertical-tab: [\u{1b}[31m\\u{b}\u{1b}[0m]
+     
+   ✔ stderr is empty
+ ✘ [1m‘exa -x’[0m produces an across grid of file names
+   ✔ command was executed
+   ✔ status code matches
+   ✘ stdout did not match the file
+     Difference between expected and got:
+    +ansi: [\u{1b}[31m\\u{1b}\u{1b}[0m[34mblue\u{1b}[31m\\u{1b}\u{1b}[0m[0m]
+    +ascii: hello
+    +backspace: [\u{1b}[31m\\u{8}\u{1b}[0m]
+    +bell: [\u{1b}[31m\\u{7}\u{1b}[0m]
+    +emoji: [\u{1f192}]
+    +escape: [\u{1b}[31m\\u{1b}\u{1b}[0m]
+    +form-feed: [\u{1b}[31m\\u{c}\u{1b}[0m]
+    +invalid-utf8-1: [\u{fffd}]
+    +invalid-utf8-2: [\u{fffd}(]
+    +invalid-utf8-3: [\u{fffd}(]
+    +invalid-utf8-4: [\u{fffd}(\u{fffd}(]
+    +\u{1b}[1;34mlinks\u{1b}[0m
+    +\u{1b}[1;34mnew-line-dir: [\u{1b}[0m\u{1b}[31m\\n\u{1b}[1;34m]\u{1b}[0m
+    +new-line: [\u{1b}[31m\\n\u{1b}[0m]
+    +return: [\u{1b}[31m\\r\u{1b}[0m]
+    +tab: [\u{1b}[31m\\t\u{1b}[0m]
+    +utf-8: p\u{e2}t\u{e9}
+    +vertical-tab: [\u{1b}[31m\\u{b}\u{1b}[0m]
+    -ansi: [\u{1b}[31m\\u{1b}\u{1b}[0m[34mblue\u{1b}[31m\\u{1b}\u{1b}[0m[0m]  ascii: hello            backspace: [\u{1b}[31m\\u{8}\u{1b}[0m]
+    -bell: [\u{1b}[31m\\u{7}\u{1b}[0m]                    emoji: [\u{1f192}]             escape: [\u{1b}[31m\\u{1b}\u{1b}[0m]
+    -form-feed: [\u{1b}[31m\\u{c}\u{1b}[0m]               invalid-utf8-1: [\u{fffd}]     invalid-utf8-2: [\u{fffd}(]
+    -invalid-utf8-3: [\u{fffd}(]             invalid-utf8-4: [\u{fffd}(\u{fffd}(]  \u{1b}[1;34mlinks\u{1b}[0m
+    -\u{1b}[1;34mnew-line-dir: [\u{1b}[0m\u{1b}[31m\\n\u{1b}[1;34m]\u{1b}[0m               new-line: [\u{1b}[31m\\n\u{1b}[0m]          return: [\u{1b}[31m\\r\u{1b}[0m]
+    -tab: [\u{1b}[31m\\t\u{1b}[0m]                        utf-8: p\u{e2}t\u{e9}             vertical-tab: [\u{1b}[31m\\u{b}\u{1b}[0m]
+     
+   ✔ stderr is empty
+ ✔ [1m‘exa -d’[0m displays, [1m‘.’[0m, [1m‘..’[0m, and [1m‘/’[0m correctly
+ ✘ [1m‘exa -R’[0m produces several grids of file names
+   ✔ command was executed
+   ✔ status code matches
+   ✘ stdout did not match the file
+     Difference between expected and got:
+    +ansi: [\u{1b}[31m\\u{1b}\u{1b}[0m[34mblue\u{1b}[31m\\u{1b}\u{1b}[0m[0m]
+    +ascii: hello
+    +backspace: [\u{1b}[31m\\u{8}\u{1b}[0m]
+    +bell: [\u{1b}[31m\\u{7}\u{1b}[0m]
+    +emoji: [\u{1f192}]
+    +escape: [\u{1b}[31m\\u{1b}\u{1b}[0m]
+    +form-feed: [\u{1b}[31m\\u{c}\u{1b}[0m]
+    +invalid-utf8-1: [\u{fffd}]
+    +invalid-utf8-2: [\u{fffd}(]
+    +invalid-utf8-3: [\u{fffd}(]
+    +invalid-utf8-4: [\u{fffd}(\u{fffd}(]
+    +\u{1b}[1;34mlinks\u{1b}[0m
+    +\u{1b}[1;34mnew-line-dir: [\u{1b}[0m\u{1b}[31m\\n\u{1b}[1;34m]\u{1b}[0m
+    +new-line: [\u{1b}[31m\\n\u{1b}[0m]
+    +return: [\u{1b}[31m\\r\u{1b}[0m]
+    +tab: [\u{1b}[31m\\t\u{1b}[0m]
+    +utf-8: p\u{e2}t\u{e9}
+    +vertical-tab: [\u{1b}[31m\\u{b}\u{1b}[0m]
+    -ansi: [\u{1b}[31m\\u{1b}\u{1b}[0m[34mblue\u{1b}[31m\\u{1b}\u{1b}[0m[0m]  form-feed: [\u{1b}[31m\\u{c}\u{1b}[0m]      \u{1b}[1;34mnew-line-dir: [\u{1b}[0m\u{1b}[31m\\n\u{1b}[1;34m]\u{1b}[0m
+    -ascii: hello                     invalid-utf8-1: [\u{fffd}]     new-line: [\u{1b}[31m\\n\u{1b}[0m]
+    -backspace: [\u{1b}[31m\\u{8}\u{1b}[0m]               invalid-utf8-2: [\u{fffd}(]    return: [\u{1b}[31m\\r\u{1b}[0m]
+    -bell: [\u{1b}[31m\\u{7}\u{1b}[0m]                    invalid-utf8-3: [\u{fffd}(]    tab: [\u{1b}[31m\\t\u{1b}[0m]
+    -emoji: [\u{1f192}]                      invalid-utf8-4: [\u{fffd}(\u{fffd}(]  utf-8: p\u{e2}t\u{e9}
+    -escape: [\u{1b}[31m\\u{1b}\u{1b}[0m]                 \u{1b}[1;34mlinks\u{1b}[0m                   vertical-tab: [\u{1b}[31m\\u{b}\u{1b}[0m]
+     
+     /testcases/file-names/links:
+     \u{1b}[36manother: [\u{1b}[31m\\n\u{1b}[36m]\u{1b}[0m  \u{1b}[31mbroken\u{1b}[0m  \u{1b}[36msubfile\u{1b}[0m
+     
+     /testcases/file-names/new-line-dir: [\\n]:
+     another: [\u{1b}[31m\\n\u{1b}[0m]  subfile
+     
+   ✔ stderr is empty
+ ✘ [1m‘exa’[0m highlights symlinks and broken symlinks
+   ✔ command was executed
+   ✔ status code matches
+   ✘ stdout did not match the file
+     Difference between expected and got:
+    +\u{1b}[31mbroken\u{1b}[0m
+    +\u{1b}[36mcurrent_dir\u{1b}[0m
+    +\u{1b}[31mforbidden\u{1b}[0m
+    +\u{1b}[31mitself\u{1b}[0m
+    +\u{1b}[36mparent_dir\u{1b}[0m
+    +\u{1b}[36mroot\u{1b}[0m
+    +some_file
+    +\u{1b}[36msome_file_absolute\u{1b}[0m
+    +\u{1b}[36msome_file_relative\u{1b}[0m
+    +\u{1b}[36musr\u{1b}[0m
+    -\u{1b}[31mbroken\u{1b}[0m       \u{1b}[31mforbidden\u{1b}[0m  \u{1b}[36mparent_dir\u{1b}[0m  some_file           \u{1b}[36msome_file_relative\u{1b}[0m
+    -\u{1b}[36mcurrent_dir\u{1b}[0m  \u{1b}[31mitself\u{1b}[0m     \u{1b}[36mroot\u{1b}[0m        \u{1b}[36msome_file_absolute\u{1b}[0m  \u{1b}[36musr\u{1b}[0m
+     
+   ✔ stderr is empty
+ ✘ [1m‘COLUMNS=40 exa’[0m produces a grid of 4 columns
+   ✔ command was executed
+   ✔ status code matches
+   ✘ stdout did not match the file
+     Difference between expected and got:
+    +1_bytes
+    +1_KiB
+    +1_MiB
+    +2_bytes
+    +2_KiB
+    +2_MiB
+    +3_bytes
+    +3_KiB
+    +3_MiB
+    +4_bytes
+    +4_KiB
+    +4_MiB
+    +5_bytes
+    +5_KiB
+    +5_MiB
+    +6_bytes
+    +6_KiB
+    +6_MiB
+    +7_bytes
+    +7_KiB
+    +7_MiB
+    +8_bytes
+    +8_KiB
+    +8_MiB
+    +9_bytes
+    +9_KiB
+    +9_MiB
+    +10_bytes
+    +10_KiB
+    +10_MiB
+    +11_bytes
+    +11_KiB
+    +11_MiB
+    +12_bytes
+    +12_KiB
+    +12_MiB
+    +13_bytes
+    +13_KiB
+    +13_MiB
+    -1_bytes  4_KiB    7_MiB     11_bytes
+    -1_KiB    4_MiB    8_bytes   11_KiB
+    -1_MiB    5_bytes  8_KiB     11_MiB
+    -2_bytes  5_KiB    8_MiB     12_bytes
+    -2_KiB    5_MiB    9_bytes   12_KiB
+    -2_MiB    6_bytes  9_KiB     12_MiB
+    -3_bytes  6_KiB    9_MiB     13_bytes
+    -3_KiB    6_MiB    10_bytes  13_KiB
+    -3_MiB    7_bytes  10_KiB    13_MiB
+    -4_bytes  7_KiB    10_MiB    
+     
+   ✔ stderr is empty
+ ✘ [1m‘COLUMNS=80 exa’[0m produces a grid of 8 columns
+   ✔ command was executed
+   ✔ status code matches
+   ✘ stdout did not match the file
+     Difference between expected and got:
+    +1_bytes
+    +1_KiB
+    +1_MiB
+    +2_bytes
+    +2_KiB
+    +2_MiB
+    +3_bytes
+    +3_KiB
+    +3_MiB
+    +4_bytes
+    +4_KiB
+    +4_MiB
+    +5_bytes
+    +5_KiB
+    +5_MiB
+    +6_bytes
+    +6_KiB
+    +6_MiB
+    +7_bytes
+    +7_KiB
+    +7_MiB
+    +8_bytes
+    +8_KiB
+    +8_MiB
+    +9_bytes
+    +9_KiB
+    +9_MiB
+    +10_bytes
+    +10_KiB
+    +10_MiB
+    +11_bytes
+    +11_KiB
+    +11_MiB
+    +12_bytes
+    +12_KiB
+    +12_MiB
+    +13_bytes
+    +13_KiB
+    +13_MiB
+    -1_bytes  2_MiB    4_KiB    6_bytes  7_MiB    9_KiB     11_bytes  12_MiB
+    -1_KiB    3_bytes  4_MiB    6_KiB    8_bytes  9_MiB     11_KiB    13_bytes
+    -1_MiB    3_KiB    5_bytes  6_MiB    8_KiB    10_bytes  11_MiB    13_KiB
+    -2_bytes  3_MiB    5_KiB    7_bytes  8_MiB    10_KiB    12_bytes  13_MiB
+    -2_KiB    4_bytes  5_MiB    7_KiB    9_bytes  10_MiB    12_KiB    
+     
+   ✔ stderr is empty
+ ✘ [1m‘COLUMNS=120 exa’[0m produces a grid of 13 columns
+   ✔ command was executed
+   ✔ status code matches
+   ✘ stdout did not match the file
+     Difference between expected and got:
+    +1_bytes
+    +1_KiB
+    +1_MiB
+    +2_bytes
+    +2_KiB
+    +2_MiB
+    +3_bytes
+    +3_KiB
+    +3_MiB
+    +4_bytes
+    +4_KiB
+    +4_MiB
+    +5_bytes
+    +5_KiB
+    +5_MiB
+    +6_bytes
+    +6_KiB
+    +6_MiB
+    +7_bytes
+    +7_KiB
+    +7_MiB
+    +8_bytes
+    +8_KiB
+    +8_MiB
+    +9_bytes
+    +9_KiB
+    +9_MiB
+    +10_bytes
+    +10_KiB
+    +10_MiB
+    +11_bytes
+    +11_KiB
+    +11_MiB
+    +12_bytes
+    +12_KiB
+    +12_MiB
+    +13_bytes
+    +13_KiB
+    +13_MiB
+    -1_bytes  2_bytes  3_bytes  4_bytes  5_bytes  6_bytes  7_bytes  8_bytes  9_bytes  10_bytes  11_bytes  12_bytes  13_bytes
+    -1_KiB    2_KiB    3_KiB    4_KiB    5_KiB    6_KiB    7_KiB    8_KiB    9_KiB    10_KiB    11_KiB    12_KiB    13_KiB
+    -1_MiB    2_MiB    3_MiB    4_MiB    5_MiB    6_MiB    7_MiB    8_MiB    9_MiB    10_MiB    11_MiB    12_MiB    13_MiB
+     
+   ✔ stderr is empty
+ ✘ [1m‘COLUMNS=160 exa’[0m produces a grid of 13 columns
+   ✔ command was executed
+   ✔ status code matches
+   ✘ stdout did not match the file
+     Difference between expected and got:
+    +1_bytes
+    +1_KiB
+    +1_MiB
+    +2_bytes
+    +2_KiB
+    +2_MiB
+    +3_bytes
+    +3_KiB
+    +3_MiB
+    +4_bytes
+    +4_KiB
+    +4_MiB
+    +5_bytes
+    +5_KiB
+    +5_MiB
+    +6_bytes
+    +6_KiB
+    +6_MiB
+    +7_bytes
+    +7_KiB
+    +7_MiB
+    +8_bytes
+    +8_KiB
+    +8_MiB
+    +9_bytes
+    +9_KiB
+    +9_MiB
+    +10_bytes
+    +10_KiB
+    +10_MiB
+    +11_bytes
+    +11_KiB
+    +11_MiB
+    +12_bytes
+    +12_KiB
+    +12_MiB
+    +13_bytes
+    +13_KiB
+    +13_MiB
+    -1_bytes  2_bytes  3_bytes  4_bytes  5_bytes  6_bytes  7_bytes  8_bytes  9_bytes  10_bytes  11_bytes  12_bytes  13_bytes
+    -1_KiB    2_KiB    3_KiB    4_KiB    5_KiB    6_KiB    7_KiB    8_KiB    9_KiB    10_KiB    11_KiB    12_KiB    13_KiB
+    -1_MiB    2_MiB    3_MiB    4_MiB    5_MiB    6_MiB    7_MiB    8_MiB    9_MiB    10_MiB    11_MiB    12_MiB    13_MiB
+     
+   ✔ stderr is empty
+ ✘ [1m‘COLUMNS=200 exa’[0m produces a grid of 20 columns
+   ✔ command was executed
+   ✔ status code matches
+   ✘ stdout did not match the file
+     Difference between expected and got:
+    +1_bytes
+    +1_KiB
+    +1_MiB
+    +2_bytes
+    +2_KiB
+    +2_MiB
+    +3_bytes
+    +3_KiB
+    +3_MiB
+    +4_bytes
+    +4_KiB
+    +4_MiB
+    +5_bytes
+    +5_KiB
+    +5_MiB
+    +6_bytes
+    +6_KiB
+    +6_MiB
+    +7_bytes
+    +7_KiB
+    +7_MiB
+    +8_bytes
+    +8_KiB
+    +8_MiB
+    +9_bytes
+    +9_KiB
+    +9_MiB
+    +10_bytes
+    +10_KiB
+    +10_MiB
+    +11_bytes
+    +11_KiB
+    +11_MiB
+    +12_bytes
+    +12_KiB
+    +12_MiB
+    +13_bytes
+    +13_KiB
+    +13_MiB
+    -1_bytes  1_MiB    2_KiB  3_bytes  3_MiB    4_KiB  5_bytes  5_MiB    6_KiB  7_bytes  7_MiB    8_KiB  9_bytes  9_MiB     10_KiB  11_bytes  11_MiB    12_KiB  13_bytes  13_MiB
+    -1_KiB    2_bytes  2_MiB  3_KiB    4_bytes  4_MiB  5_KiB    6_bytes  6_MiB  7_KiB    8_bytes  8_MiB  9_KiB    10_bytes  10_MiB  11_KiB    12_bytes  12_MiB  13_KiB    
+     
+   ✔ stderr is empty
+ ✘ [1m‘COLUMNS=100 exa’[0m with file arguments produces a grid of 3 columns, with full paths
+   ✔ command was executed
+   ✔ status code matches
+   ✘ stdout did not match the file
+     Difference between expected and got:
+    +\u{1b}[36m/testcases/files/\u{1b}[0m1_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m1_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m1_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m2_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m2_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m2_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m3_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m3_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m3_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m4_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m4_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m4_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m5_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m5_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m5_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m6_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m6_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m6_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m7_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m7_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m7_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m8_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m8_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m8_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m9_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m9_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m9_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m10_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m10_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m10_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m11_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m11_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m11_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m12_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m12_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m12_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m13_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m13_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m13_MiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m1_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m5_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m9_MiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m1_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m5_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m10_bytes
+    -\u{1b}[36m/testcases/files/\u{1b}[0m1_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m6_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m10_KiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m2_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m6_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m10_MiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m2_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m6_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m11_bytes
+    -\u{1b}[36m/testcases/files/\u{1b}[0m2_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m7_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m11_KiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m3_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m7_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m11_MiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m3_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m7_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m12_bytes
+    -\u{1b}[36m/testcases/files/\u{1b}[0m3_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m8_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m12_KiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m4_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m8_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m12_MiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m4_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m8_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m13_bytes
+    -\u{1b}[36m/testcases/files/\u{1b}[0m4_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m9_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m13_KiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m5_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m9_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m13_MiB
+     
+   ✔ stderr is empty
+ ✘ [1m‘COLUMNS=150 exa’[0m with file arguments produces a grid of 5 columns, with full paths
+   ✔ command was executed
+   ✔ status code matches
+   ✘ stdout did not match the file
+     Difference between expected and got:
+    +\u{1b}[36m/testcases/files/\u{1b}[0m1_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m1_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m1_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m2_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m2_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m2_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m3_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m3_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m3_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m4_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m4_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m4_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m5_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m5_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m5_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m6_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m6_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m6_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m7_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m7_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m7_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m8_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m8_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m8_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m9_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m9_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m9_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m10_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m10_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m10_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m11_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m11_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m11_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m12_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m12_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m12_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m13_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m13_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m13_MiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m1_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m3_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m6_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m9_bytes   \u{1b}[36m/testcases/files/\u{1b}[0m11_MiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m1_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m4_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m6_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m9_KiB     \u{1b}[36m/testcases/files/\u{1b}[0m12_bytes
+    -\u{1b}[36m/testcases/files/\u{1b}[0m1_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m4_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m7_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m9_MiB     \u{1b}[36m/testcases/files/\u{1b}[0m12_KiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m2_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m4_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m7_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m10_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m12_MiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m2_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m5_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m7_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m10_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m13_bytes
+    -\u{1b}[36m/testcases/files/\u{1b}[0m2_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m5_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m8_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m10_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m13_KiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m3_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m5_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m8_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m11_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m13_MiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m3_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m6_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m8_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m11_KiB    
+     
+   ✔ stderr is empty
+ ✘ [1m‘COLUMNS=200 exa’[0m with file arguments produces a grid of 7 columns, with full paths
+   ✔ command was executed
+   ✔ status code matches
+   ✘ stdout did not match the file
+     Difference between expected and got:
+    +\u{1b}[36m/testcases/files/\u{1b}[0m1_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m1_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m1_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m2_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m2_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m2_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m3_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m3_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m3_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m4_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m4_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m4_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m5_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m5_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m5_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m6_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m6_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m6_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m7_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m7_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m7_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m8_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m8_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m8_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m9_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m9_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m9_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m10_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m10_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m10_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m11_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m11_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m11_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m12_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m12_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m12_MiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m13_bytes
+    +\u{1b}[36m/testcases/files/\u{1b}[0m13_KiB
+    +\u{1b}[36m/testcases/files/\u{1b}[0m13_MiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m1_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m3_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m5_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m7_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m9_bytes   \u{1b}[36m/testcases/files/\u{1b}[0m11_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m13_bytes
+    -\u{1b}[36m/testcases/files/\u{1b}[0m1_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m3_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m5_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m7_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m9_KiB     \u{1b}[36m/testcases/files/\u{1b}[0m11_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m13_KiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m1_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m3_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m5_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m7_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m9_MiB     \u{1b}[36m/testcases/files/\u{1b}[0m11_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m13_MiB
+    -\u{1b}[36m/testcases/files/\u{1b}[0m2_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m4_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m6_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m8_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m10_bytes  \u{1b}[36m/testcases/files/\u{1b}[0m12_bytes  
+    -\u{1b}[36m/testcases/files/\u{1b}[0m2_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m4_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m6_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m8_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m10_KiB    \u{1b}[36m/testcases/files/\u{1b}[0m12_KiB    
+    -\u{1b}[36m/testcases/files/\u{1b}[0m2_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m4_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m6_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m8_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m10_MiB    \u{1b}[36m/testcases/files/\u{1b}[0m12_MiB    
+     
+   ✔ stderr is empty
+   1/13 successful
+
+   ./xtests/help.toml
+ ✔ [1m‘exa --help’[0m produces the correct help text
+   1/1 successful
+
+   ./xtests/icons.toml
+ ✔ [1m‘exa -1 --icons’[0m shows icons next to file names in lines mode
+ ✘ [1m‘exa --icons’[0m shows icons next to file names in grid mode
+   ✔ command was executed
+   ✔ status code matches
+   ✘ stdout did not match the file
+     Difference between expected and got:
+    +\u{f016} 1_bytes
+    +\u{f016} 1_KiB
+    +\u{f016} 1_MiB
+    +\u{f016} 2_bytes
+    +\u{f016} 2_KiB
+    +\u{f016} 2_MiB
+    +\u{f016} 3_bytes
+    +\u{f016} 3_KiB
+    +\u{f016} 3_MiB
+    +\u{f016} 4_bytes
+    +\u{f016} 4_KiB
+    +\u{f016} 4_MiB
+    +\u{f016} 5_bytes
+    +\u{f016} 5_KiB
+    +\u{f016} 5_MiB
+    +\u{f016} 6_bytes
+    +\u{f016} 6_KiB
+    +\u{f016} 6_MiB
+    +\u{f016} 7_bytes
+    +\u{f016} 7_KiB
+    +\u{f016} 7_MiB
+    +\u{f016} 8_bytes
+    +\u{f016} 8_KiB
+    +\u{f016} 8_MiB
+    +\u{f016} 9_bytes
+    +\u{f016} 9_KiB
+    +\u{f016} 9_MiB
+    +\u{f016} 10_bytes
+    +\u{f016} 10_KiB
+    +\u{f016} 10_MiB
+    +\u{f016} 11_bytes
+    +\u{f016} 11_KiB
+    +\u{f016} 11_MiB
+    +\u{f016} 12_bytes
+    +\u{f016} 12_KiB
+    +\u{f016} 12_MiB
+    +\u{f016} 13_bytes
+    +\u{f016} 13_KiB
+    +\u{f016} 13_MiB
+    -\u{f016} 1_bytes  \u{f016} 3_bytes  \u{f016} 5_bytes  \u{f016} 7_bytes  \u{f016} 9_bytes   \u{f016} 11_bytes  \u{f016} 13_bytes
+    -\u{f016} 1_KiB    \u{f016} 3_KiB    \u{f016} 5_KiB    \u{f016} 7_KiB    \u{f016} 9_KiB     \u{f016} 11_KiB    \u{f016} 13_KiB
+    -\u{f016} 1_MiB    \u{f016} 3_MiB    \u{f016} 5_MiB    \u{f016} 7_MiB    \u{f016} 9_MiB     \u{f016} 11_MiB    \u{f016} 13_MiB
+    -\u{f016} 2_bytes  \u{f016} 4_bytes  \u{f016} 6_bytes  \u{f016} 8_bytes  \u{f016} 10_bytes  \u{f016} 12_bytes  
+    -\u{f016} 2_KiB    \u{f016} 4_KiB    \u{f016} 6_KiB    \u{f016} 8_KiB    \u{f016} 10_KiB    \u{f016} 12_KiB    
+    -\u{f016} 2_MiB    \u{f016} 4_MiB    \u{f016} 6_MiB    \u{f016} 8_MiB    \u{f016} 10_MiB    \u{f016} 12_MiB    
+     
+   ✔ stderr is empty
+ ✔ [1m‘exa -l --icons’[0m shows icons next to file names in long mode
+ ✔ [1m‘exa -lG --icons’[0m shows icons next to file names in long-grid mode
+ ✔ [1m‘exa -T --icons’[0m shows icons next to file names in tree mode
+ ✔ [1m‘exa -lT --icons’[0m shows icons next to file names in long-tree mode
+ ✘ [1m‘exa -1 --icons’[0m produces icons based on file types
+   ✔ command was executed
+   ✔ status code matches
+   ✘ stdout did not match the file
+     Difference between expected and got:
+     \u{1b}[38;5;244m\u{f016} #SAVEFILE#\u{1b}[0m
+     \u{1b}[38;5;244m\u{f016} backup~\u{1b}[0m
+     \u{1b}[38;5;137m\u{e256} compiled.class\u{1b}[0m
+     \u{f0f4} compiled.coffee
+     \u{1b}[38;5;137m\u{e74e} compiled.js\u{1b}[0m
+     \u{1b}[38;5;137m\u{f15b} compiled.o\u{1b}[0m
+     \u{1b}[31m\u{e77d} compressed.deb\u{1b}[0m
+     \u{1b}[31m\u{f410} compressed.tar.gz\u{1b}[0m
+     \u{1b}[31m\u{f410} compressed.tar.xz\u{1b}[0m
+    +\u{1b}[31m\u{f410} compressed.tgz\u{1b}[0m
+    +\u{1b}[31m\u{f410} compressed.txz\u{1b}[0m
+    -\u{1b}[31m\u{f15b} compressed.tgz\u{1b}[0m
+    -\u{1b}[31m\u{f15b} compressed.txz\u{1b}[0m
+     \u{1b}[31m\u{f410} COMPRESSED.ZIP\u{1b}[0m
+     \u{1b}[38;5;109m\u{f15b} crypto.asc\u{1b}[0m
+     \u{1b}[38;5;109m\u{f15b} crypto.signature\u{1b}[0m
+     \u{1b}[38;5;105m\u{f1c1} document.pdf\u{1b}[0m
+     \u{1b}[38;5;105m\u{f1c3} DOCUMENT.XLSX\u{1b}[0m
+     \u{1b}[38;5;244m\u{f15b} file.tmp\u{1b}[0m
+     \u{1b}[38;5;133m\u{f1c5} IMAGE.PNG\u{1b}[0m
+     \u{1b}[38;5;133m\u{f1c5} image.svg\u{1b}[0m
+     \u{1b}[38;5;93m\u{f001} lossless.flac\u{1b}[0m
+     \u{1b}[38;5;93m\u{f001} lossless.wav\u{1b}[0m
+    +\u{1b}[33m\u{f489} \u{1b}[1;4mMakefile\u{1b}[0m
+    -\u{1b}[33m\u{e779} \u{1b}[1;4mMakefile\u{1b}[0m
+     \u{1b}[38;5;92m\u{f001} music.mp3\u{1b}[0m
+     \u{1b}[38;5;92m\u{f001} MUSIC.OGG\u{1b}[0m
+     \u{1b}[38;5;135m\u{f03d} VIDEO.AVI\u{1b}[0m
+     \u{1b}[38;5;135m\u{f03d} video.wmv\u{1b}[0m
+     
+   ✔ stderr is empty
+ ✔ [1m‘exa -1 --icons’[0m produces icons based on permissions
+ ✔ [1m‘exa -1 --icons’[0m produces icons for links
+ ✔ [1m‘EXA_ICON_SPACING=0 exa -1 --icons’[0m puts no spaces between icons and file names
+ ✔ [1m‘EXA_ICON_SPACING=1 exa -1 --icons’[0m puts one space between icons and file names
+ ✔ [1m‘EXA_ICON_SPACING=2 exa -1 --icons’[0m puts two spaces between icons and file names
+ ✔ [1m‘EXA_ICON_SPACING=3 exa -1 --icons’[0m puts three spaces between icons and file names
+   11/13 successful
+
+   ./xtests/ignore-glob.toml
+ ✔ [1m‘exa -1 -I’[0m ignores based on a glob
+ ✔ [1m‘exa -1 -I’[0m ignores based on multiple globs
+   2/2 successful
+
+   ./xtests/input-options.toml
+ ✔ exa can handle invalid UTF-8 in command-line arguments
+ ✔ exa displays an error for an unknown short option
+ ✔ exa displays an error for an unknown long option
+ ✔ exa displays an error for an option missing a parameter
+ ✔ exa displays an error for an option that cannot take a parameter has one
+ ✔ exa displays an error for option that takes the wrong parameter
+ ✔ exa displays a warning for a useless option in strict mode
+ ✔ exa displays a warning for a short option given twice in strict mode
+ ✔ exa displays a warning for a short option also given as long in strict mode
+   9/9 successful
+
+   ./xtests/lines-view.toml
+ ✔ [1m‘exa -1’[0m displays file names, one on each line
+ ✔ [1m‘exa -1d’[0m displays, [1m‘.’[0m, [1m‘..’[0m, and [1m‘/’[0m correctly
+ ✔ [1m‘exa -1’[0m lists the destination of symlinks
+ ✔ [1m‘exa -1d’[0m with file arguments lists the destination of symlinks
+   4/4 successful
+
+   ./xtests/sorting.toml
+ ✔ [1m‘exa -1 --sort=name’[0m sorts by file name
+ ✔ [1m‘exa -1 --sort=Name’[0m sorts by file name (case-sensitively)
+ ✔ [1m‘exa -1 --sort=ext’[0m sorts by file extension
+ ✔ [1m‘exa -1 --sort=Ext’[0m sorts by file extension (case-sensitively)
+ ✔ [1m‘exa -1 --sort=type’[0m sorts by file kind (files and symlinks)
+ ✔ [1m‘exa -1 --sort=type’[0m sorts by file kind (special files)
+ ✔ [1m‘exa -l --inode --sort=inode’[0m sorts by file inode
+ ✔ [1m‘exa -1 --sort=modified’[0m sorts most recently modified at the bottom
+ ✔ [1m‘exa -1 --sort=modified -r’[0m sorts most recently modified at the top
+ ✔ [1m‘exa -1 --sort=newest’[0m sorts most recently modified at the bottom
+ ✔ [1m‘exa -1 --sort=newest -r’[0m sorts most recently modified at the top
+ ✔ [1m‘exa -1 --sort=oldest’[0m sorts most recently modified at the top
+ ✔ [1m‘exa -1 --sort=oldest -r’[0m sorts most recently modified at the bottom
+ ✔ [1m‘exa -1 --sort=created’[0m sorts by created date
+ ✔ [1m‘exa -1 --sort=accessed’[0m sorts by accessed date
+ ✔ [1m‘exa -G --sort=name -r’[0m with file arguments sorts by file name in reverse order
+ ✔ [1m‘exa -1 --sort=name -r’[0m with file arguments sorts by file name in reverse order
+   17/17 successful
+
+   ./xtests/themes.toml
+ ✔ exa uses [1m‘EXA_COLORS’[0m to theme symlinks
+ ✔ exa uses [1m‘LS_COLORS’[0m to theme pipes and devices
+ ✔ exa uses [1m‘EXA_COLORS’[0m to theme pipes and devices
+ ✔ exa prefers [1m‘EXA_COLORS’[0m over [1m‘LS_COLORS’[0m to theme pipes and devices
+ ✔ exa uses [1m‘LS_COLORS’[0m to theme files based on their extension
+ ✔ exa uses [1m‘EXA_COLORS’[0m to theme files based on their extension
+ ✔ exa uses both [1m‘LS_COLORS’[0m and [1m‘EXA_COLORS’[0m to theme files based on their extension
+ ✔ exa uses [1m‘EXA_COLORS’[0m with only [1m‘reset’[0m to not theme any files
+ ✔ exa uses [1m‘EXA_COLORS’[0m with [1m‘reset:’[0m to theme files based on their extension, and no others
+ ✔ exa ignores [1m‘LS_COLORS’[0m with [1m‘reset:’[0m
+ ✔ exa uses [1m‘EXA_COLORS’[0m to theme metadata
+   11/11 successful
+
+   ./xtests/tree-view.toml
+ ✔ [1m‘exa -T’[0m produces a tree of file names
+ ✔ [1m‘exa -T’[0m lists the destination of symlinks
+ ✔ [1m‘exa -T’[0m displays an inaccessible directory
+   3/3 successful
