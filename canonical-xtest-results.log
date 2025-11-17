@@ -1,133 +1,100 @@
 
    ./xtests/attributes.toml
- ✘ [1m‘exa -@lT’[0m produces a tree view with metadata and attribute entries
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[36m/testcases/\u{1b}[1;34mattributes\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mdirs\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mno-xattrs_empty\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[36m/testcases/\u{1b}[1;34mattributes\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mdirs\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mno-xattrs_empty\u{1b}[0m
-     \u{1b}[1;34md\u{1b}[0m\u{1b}[38;5;244m---------\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mno-xattrs_empty_forbidden\u{1b}[0m
-                                          \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[31m<Permission denied (os error 13)>\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mno-xattrs_one-file\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m file-in-question
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mno-xattrs_one-file\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m file-in-question
-     \u{1b}[1;34md\u{1b}[0m\u{1b}[38;5;244m---------\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mno-xattrs_one-file_forbidden\u{1b}[0m
-                                          \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[31m<Permission denied (os error 13)>\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mno-xattrs_two-files\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m that-file
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m this-file
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mno-xattrs_two-files\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m that-file
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m this-file
-     \u{1b}[1;34md\u{1b}[0m\u{1b}[38;5;244m---------\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mno-xattrs_two-files_forbidden\u{1b}[0m
-                                          \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[31m<Permission denied (os error 13)>\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m@ \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mone-xattr_empty\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m@ \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mone-xattr_empty\u{1b}[0m
-                                          \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m user.greeting (len 5)
-     \u{1b}[1;34md\u{1b}[0m\u{1b}[38;5;244m---------\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mone-xattr_empty_forbidden\u{1b}[0m
-                                          \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[31m<Permission denied (os error 13)>\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m@ \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mone-xattr_one-file\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m@ \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mone-xattr_one-file\u{1b}[0m
-                                          \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m user.greeting (len 5)
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m file-in-question
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m file-in-question
-     \u{1b}[1;34md\u{1b}[0m\u{1b}[38;5;244m---------\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mone-xattr_one-file_forbidden\u{1b}[0m
-                                          \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[31m<Permission denied (os error 13)>\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m@ \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mone-xattr_two-files\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m@ \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mone-xattr_two-files\u{1b}[0m
-                                          \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m user.greeting (len 5)
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m that-file
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m this-file
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m that-file
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m this-file
-     \u{1b}[1;34md\u{1b}[0m\u{1b}[38;5;244m---------\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mone-xattr_two-files_forbidden\u{1b}[0m
-                                          \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[31m<Permission denied (os error 13)>\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m@ \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mtwo-xattrs_empty\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m@ \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mtwo-xattrs_empty\u{1b}[0m
-                                          \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m user.greeting (len 5)
-                                          \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m user.another_greeting (len 2)
-     \u{1b}[1;34md\u{1b}[0m\u{1b}[38;5;244m---------\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mtwo-xattrs_empty_forbidden\u{1b}[0m
-                                          \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[31m<Permission denied (os error 13)>\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m@ \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mtwo-xattrs_one-file\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m@ \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mtwo-xattrs_one-file\u{1b}[0m
-                                          \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m user.greeting (len 5)
-                                          \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m user.another_greeting (len 2)
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m file-in-question
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m file-in-question
-     \u{1b}[1;34md\u{1b}[0m\u{1b}[38;5;244m---------\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mtwo-xattrs_one-file_forbidden\u{1b}[0m
-                                          \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[31m<Permission denied (os error 13)>\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m@ \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mtwo-xattrs_two-files\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m@ \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mtwo-xattrs_two-files\u{1b}[0m
-                                          \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m user.greeting (len 5)
-                                          \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m user.another_greeting (len 2)
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m that-file
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m this-file
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m that-file
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m this-file
-     \u{1b}[1;34md\u{1b}[0m\u{1b}[38;5;244m---------\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mtwo-xattrs_two-files_forbidden\u{1b}[0m
-                                          \u{1b}[38;5;244m\u{2502}     \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[31m<Permission denied (os error 13)>\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mfiles\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m   \u{251c}\u{2500}\u{2500}\u{1b}[0m no-xattrs
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mfiles\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m   \u{251c}\u{2500}\u{2500}\u{1b}[0m no-xattrs
-     .\u{1b}[38;5;244m---------\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m   \u{251c}\u{2500}\u{2500}\u{1b}[0m no-xattrs_forbidden
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m@ \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m   \u{251c}\u{2500}\u{2500}\u{1b}[0m one-xattr
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m@ \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m   \u{251c}\u{2500}\u{2500}\u{1b}[0m one-xattr
-                                          \u{1b}[38;5;244m   \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m user.greeting (len 5)
-     .\u{1b}[38;5;244m---------\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m   \u{251c}\u{2500}\u{2500}\u{1b}[0m one-xattr_forbidden
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m@ \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m   \u{251c}\u{2500}\u{2500}\u{1b}[0m two-xattrs
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m@ \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m   \u{251c}\u{2500}\u{2500}\u{1b}[0m two-xattrs
-                                          \u{1b}[38;5;244m   \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m user.greeting (len 5)
-                                          \u{1b}[38;5;244m   \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m user.another_greeting (len 2)
-     .\u{1b}[38;5;244m---------\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m   \u{2514}\u{2500}\u{2500}\u{1b}[0m two-xattrs_forbidden
-     
-   ✔ stderr is empty
+ ✔ [1m‘exa -@lT’[0m produces a tree view with metadata and attribute entries
  ✔ [1m‘exa -@T’[0m produces a tree view with attribute entries
  ✔ [1m‘exa -@T’[0m with file arguments produces a tree view with attribute entries
- ✘ [1m‘exa -@T’[0m produces a tree view with attribute entries of symlinks
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     \u{1b}[36m/testcases/\u{1b}[1;34mlinks\u{1b}[0m
-     \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36mbroken\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mnowhere\u{1b}[0m
-     \u{1b}[38;5;244m\u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[31m<No such file or directory (os error 2)>\u{1b}[0m
-     \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36mcurrent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m.\u{1b}[0m
-    +\u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36mforbidden\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/proc/1/\u{1b}[1;34mroot\u{1b}[0m
-    -\u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36mforbidden\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31m/proc/1/root\u{1b}[0m
-    -\u{1b}[38;5;244m\u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[31m<Permission denied (os error 13)>\u{1b}[0m
-     \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36mitself\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mitself\u{1b}[0m
-     \u{1b}[38;5;244m\u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[31m<Too many levels of symbolic links (os error 40)>\u{1b}[0m
-     \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36mparent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m..\u{1b}[0m
-     \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36mroot\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m/\u{1b}[0m
-     \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m some_file
-     \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36msome_file_absolute\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/testcases/links/\u{1b}[0msome_file
-     \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36msome_file_relative\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m some_file
-     \u{1b}[38;5;244m\u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36musr\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/\u{1b}[1;34musr\u{1b}[0m
-     
-   ✔ stderr is empty
- ✘ [1m‘exa -@T’[0m displays an inaccessible directory with errors
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +\u{1b}[36m/proc/1/root\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m/\u{1b}[0m
-    -\u{1b}[36m/proc/1/root\u{1b}[0m
-    -\u{1b}[38;5;244m\u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[31m<Permission denied (os error 13)>\u{1b}[0m
-     
-   ✔ stderr is empty
-   2/5 successful
+ ✔ [1m‘exa -@T’[0m produces a tree view with attribute entries of symlinks
+ ✔ [1m‘exa -@T’[0m displays an inaccessible directory with errors
+   5/5 successful
 
    ./xtests/colour-term.toml
  ✔ [1m‘exa -l --colour=always’[0m always uses colours for metadata
  ✔ [1m‘exa -l --colour=never’[0m never uses colours for metadata
- ✔ [1m‘exa -l --colour=automatic’[0m uses colours dependently for metadata
+ ✘ [1m‘exa -l --colour=automatic’[0m uses colours dependently for metadata
+   ✔ command was executed
+   ✔ status code matches
+   ✘ stdout did not match the file
+     Difference between expected and got:
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m1\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 1_bytes
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m1.0\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 1_KiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m1.0\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 1_MiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m2\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 2_bytes
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m2.0\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 2_KiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m2.1\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 2_MiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m3\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 3_bytes
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m3.1\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 3_KiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m3.1\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 3_MiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m4\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 4_bytes
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m4.1\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 4_KiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m4.2\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 4_MiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m5\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 5_bytes
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m5.1\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 5_KiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m5.2\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 5_MiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m6\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 6_bytes
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m6.1\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 6_KiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m6.3\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 6_MiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m7\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 7_bytes
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m7.2\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 7_KiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m7.3\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 7_MiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m8\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 8_bytes
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m8.2\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 8_KiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m8.4\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 8_MiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m9\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 9_bytes
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m9.2\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 9_KiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m9.4\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 9_MiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m   \u{1b}[1;32m10\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 10_bytes
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m10\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 10_KiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m10\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 10_MiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m   \u{1b}[1;32m11\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 11_bytes
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m11\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 11_KiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m12\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 11_MiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m   \u{1b}[1;32m12\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 12_bytes
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m12\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 12_KiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m13\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 12_MiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m   \u{1b}[1;32m13\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 13_bytes
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m13\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 13_KiB
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m14\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m 13_MiB
+    -.rw-r--r--    1 cassowary  1 Jan 12:34 1_bytes
+    -.rw-r--r-- 1.0k cassowary  1 Jan 12:34 1_KiB
+    -.rw-r--r-- 1.0M cassowary  1 Jan 12:34 1_MiB
+    -.rw-r--r--    2 cassowary  1 Jan 12:34 2_bytes
+    -.rw-r--r-- 2.0k cassowary  1 Jan 12:34 2_KiB
+    -.rw-r--r-- 2.1M cassowary  1 Jan 12:34 2_MiB
+    -.rw-r--r--    3 cassowary  1 Jan 12:34 3_bytes
+    -.rw-r--r-- 3.1k cassowary  1 Jan 12:34 3_KiB
+    -.rw-r--r-- 3.1M cassowary  1 Jan 12:34 3_MiB
+    -.rw-r--r--    4 cassowary  1 Jan 12:34 4_bytes
+    -.rw-r--r-- 4.1k cassowary  1 Jan 12:34 4_KiB
+    -.rw-r--r-- 4.2M cassowary  1 Jan 12:34 4_MiB
+    -.rw-r--r--    5 cassowary  1 Jan 12:34 5_bytes
+    -.rw-r--r-- 5.1k cassowary  1 Jan 12:34 5_KiB
+    -.rw-r--r-- 5.2M cassowary  1 Jan 12:34 5_MiB
+    -.rw-r--r--    6 cassowary  1 Jan 12:34 6_bytes
+    -.rw-r--r-- 6.1k cassowary  1 Jan 12:34 6_KiB
+    -.rw-r--r-- 6.3M cassowary  1 Jan 12:34 6_MiB
+    -.rw-r--r--    7 cassowary  1 Jan 12:34 7_bytes
+    -.rw-r--r-- 7.2k cassowary  1 Jan 12:34 7_KiB
+    -.rw-r--r-- 7.3M cassowary  1 Jan 12:34 7_MiB
+    -.rw-r--r--    8 cassowary  1 Jan 12:34 8_bytes
+    -.rw-r--r-- 8.2k cassowary  1 Jan 12:34 8_KiB
+    -.rw-r--r-- 8.4M cassowary  1 Jan 12:34 8_MiB
+    -.rw-r--r--    9 cassowary  1 Jan 12:34 9_bytes
+    -.rw-r--r-- 9.2k cassowary  1 Jan 12:34 9_KiB
+    -.rw-r--r-- 9.4M cassowary  1 Jan 12:34 9_MiB
+    -.rw-r--r--   10 cassowary  1 Jan 12:34 10_bytes
+    -.rw-r--r--  10k cassowary  1 Jan 12:34 10_KiB
+    -.rw-r--r--  10M cassowary  1 Jan 12:34 10_MiB
+    -.rw-r--r--   11 cassowary  1 Jan 12:34 11_bytes
+    -.rw-r--r--  11k cassowary  1 Jan 12:34 11_KiB
+    -.rw-r--r--  12M cassowary  1 Jan 12:34 11_MiB
+    -.rw-r--r--   12 cassowary  1 Jan 12:34 12_bytes
+    -.rw-r--r--  12k cassowary  1 Jan 12:34 12_KiB
+    -.rw-r--r--  13M cassowary  1 Jan 12:34 12_MiB
+    -.rw-r--r--   13 cassowary  1 Jan 12:34 13_bytes
+    -.rw-r--r--  13k cassowary  1 Jan 12:34 13_KiB
+    -.rw-r--r--  14M cassowary  1 Jan 12:34 13_MiB
+     
+   ✔ stderr is empty
  ✘ [1m‘exa --colour=never’[0m never uses colours for file names
    ✔ command was executed
    ✔ status code matches
@@ -161,7 +128,7 @@
    ✔ stderr is empty
  ✔ [1m‘exa --colour=never’[0m never uses colours for files based on their extensions
  ✔ [1m‘exa -T --colour=never’[0m never uses colours for punctuation and symlink targets
-   5/6 successful
+   4/6 successful
 
    ./xtests/debug-logging.toml
  ✔ [1m‘EXA_DEBUG=1 exa’[0m produces debug output
@@ -169,126 +136,26 @@
    2/2 successful
 
    ./xtests/details-view-dates.toml
- ✘ [1m‘exa -lh’[0m produces a table using the modified time field
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     \u{1b}[4mPermissions\u{1b}[0m \u{1b}[4mSize\u{1b}[0m \u{1b}[4mUser\u{1b}[0m      \u{1b}[4mDate Modified\u{1b}[0m \u{1b}[4mName\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m15 Jun  2006\u{1b}[0m  peach
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 3 Mar  2003\u{1b}[0m  pear
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m22 Dec  2009\u{1b}[0m  plum
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m15 Jun  2006\u{1b}[0m  peach
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 3 Mar  2003\u{1b}[0m  pear
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m22 Dec  2009\u{1b}[0m  plum
-     
-   ✔ stderr is empty
- ✘ [1m‘exa -lh --time=modified’[0m produces a table using the modified time field
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     \u{1b}[4mPermissions\u{1b}[0m \u{1b}[4mSize\u{1b}[0m \u{1b}[4mUser\u{1b}[0m      \u{1b}[4mDate Modified\u{1b}[0m \u{1b}[4mName\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m15 Jun  2006\u{1b}[0m  peach
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 3 Mar  2003\u{1b}[0m  pear
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m22 Dec  2009\u{1b}[0m  plum
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m15 Jun  2006\u{1b}[0m  peach
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 3 Mar  2003\u{1b}[0m  pear
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m22 Dec  2009\u{1b}[0m  plum
-     
-   ✔ stderr is empty
- ✘ [1m‘exa -lh --time=accessed’[0m produces a table using the accessed time field
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     \u{1b}[4mPermissions\u{1b}[0m \u{1b}[4mSize\u{1b}[0m \u{1b}[4mUser\u{1b}[0m      \u{1b}[4mDate Accessed\u{1b}[0m \u{1b}[4mName\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m22 Dec  2009\u{1b}[0m  peach
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m15 Jun  2006\u{1b}[0m  pear
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 3 Mar  2003\u{1b}[0m  plum
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m22 Dec  2009\u{1b}[0m  peach
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m15 Jun  2006\u{1b}[0m  pear
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m     \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 3 Mar  2003\u{1b}[0m  plum
-     
-   ✔ stderr is empty
+ ✔ [1m‘exa -lh’[0m produces a table using the modified time field
+ ✔ [1m‘exa -lh --time=modified’[0m produces a table using the modified time field
+ ✔ [1m‘exa -lh --time=accessed’[0m produces a table using the accessed time field
  ✘ [1m‘exa -l’[0m handles dates far past and future dates
    ✔ command was executed
    ✔ status code matches
    ✘ stdout did not match the file
      Difference between expected and got:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m root \u{1b}[34m 1 Jan  2300\u{1b}[0m beyond-the-future
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m root \u{1b}[34m13 Dec  1901\u{1b}[0m the-distant-past
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m \u{1b}[34m 1 Jan  2300\u{1b}[0m beyond-the-future
+     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m \u{1b}[34m 1 Jan  2300\u{1b}[0m beyond-the-future
+    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m \u{1b}[34m13 Dec  1901\u{1b}[0m the-distant-past
     -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m \u{1b}[34m 1 Jan  1700\u{1b}[0m the-distant-past
      
    ✔ stderr is empty
- ✘ [1m‘exa -l --time-style=long-iso’[0m produces a table using the long-iso date format
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2006-06-15 23:14\u{1b}[0m peach
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2003-03-03 00:00\u{1b}[0m pear
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2009-12-22 10:38\u{1b}[0m plum
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2006-06-15 23:14\u{1b}[0m peach
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2003-03-03 00:00\u{1b}[0m pear
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2009-12-22 10:38\u{1b}[0m plum
-     
-   ✔ stderr is empty
- ✘ [1m‘exa -l --time-style=full-iso’[0m produces a table using the full-iso date format
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2006-06-15 23:14:29.000000000 +0000\u{1b}[0m peach
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2003-03-03 00:00:00.000000000 +0000\u{1b}[0m pear
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2009-12-22 10:38:53.000000000 +0000\u{1b}[0m plum
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2006-06-15 23:14:29.000000000 +0000\u{1b}[0m peach
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2003-03-03 00:00:00.000000000 +0000\u{1b}[0m pear
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2009-12-22 10:38:53.000000000 +0000\u{1b}[0m plum
-     
-   ✔ stderr is empty
- ✘ [1m‘exa -l --time-style=iso’[0m produces a table using the iso date format
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2006-06-15\u{1b}[0m peach
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2003-03-03\u{1b}[0m pear
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2009-12-22\u{1b}[0m plum
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2006-06-15\u{1b}[0m peach
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2003-03-03\u{1b}[0m pear
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m2009-12-22\u{1b}[0m plum
-     
-   ✔ stderr is empty
- ✘ [1m‘exa -l’[0m using a locale with 4-character-long month abbreviations ([1m‘ja_JP’[0m) sizes the date column correctly
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m15  6\u{6708}  2006\u{1b}[0m peach
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 3  3\u{6708}  2003\u{1b}[0m pear
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m22 12\u{6708}  2009\u{1b}[0m plum
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m15  6\u{6708}  2006\u{1b}[0m peach
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 3  3\u{6708}  2003\u{1b}[0m pear
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m22 12\u{6708}  2009\u{1b}[0m plum
-     
-   ✔ stderr is empty
- ✘ [1m‘exa -l’[0m using a locale with 5-character-long month abbreviations ([1m‘fr_FR’[0m) sizes the date column correctly
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m15 juin   2006\u{1b}[0m peach
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 3 mars   2003\u{1b}[0m pear
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m22 d\u{e9}c.   2009\u{1b}[0m plum
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m15 juin   2006\u{1b}[0m peach
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 3 mars   2003\u{1b}[0m pear
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m22 d\u{e9}c.   2009\u{1b}[0m plum
-     
-   ✔ stderr is empty
+ ✔ [1m‘exa -l --time-style=long-iso’[0m produces a table using the long-iso date format
+ ✔ [1m‘exa -l --time-style=full-iso’[0m produces a table using the full-iso date format
+ ✔ [1m‘exa -l --time-style=iso’[0m produces a table using the iso date format
+ ✔ [1m‘exa -l’[0m using a locale with 4-character-long month abbreviations ([1m‘ja_JP’[0m) sizes the date column correctly
+ ✔ [1m‘exa -l’[0m using a locale with 5-character-long month abbreviations ([1m‘fr_FR’[0m) sizes the date column correctly
  ✔ [1m‘exa -l’[0m using a locale ([1m‘fr_FR’[0m) display dates of the current year with localized month name
-   1/10 successful
+   9/10 successful
 
    ./xtests/details-view-filesizes.toml
  ✔ [1m‘exa -lb’[0m produces a details table with binary file sizes
@@ -619,34 +486,8 @@
  ✔ [1m‘exa -lh’[0m with an empty directory skips the header
  ✔ [1m‘exa -l’[0m handles file kinds
  ✔ [1m‘exa -lF’[0m handles and classifies file kinds
- ✘ [1m‘exa -lF’[0m handles and classifies symlink kinds
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m  \u{1b}[1;32m7\u{1b}[0m root \u{1b}[36mbroken\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mnowhere\u{1b}[0m
-    +\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m  \u{1b}[1;32m1\u{1b}[0m root \u{1b}[36mcurrent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m.\u{1b}[0m/
-    +\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m \u{1b}[1;32m12\u{1b}[0m root \u{1b}[36mforbidden\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/proc/1/\u{1b}[1;34mroot\u{1b}[0m/
-    +\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m  \u{1b}[1;32m6\u{1b}[0m root \u{1b}[36mitself\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mitself\u{1b}[0m
-    +\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m  \u{1b}[1;32m2\u{1b}[0m root \u{1b}[36mparent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m..\u{1b}[0m/
-    +\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m  \u{1b}[1;32m1\u{1b}[0m root \u{1b}[36mroot\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m/\u{1b}[0m/
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m root some_file
-    +\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m \u{1b}[1;32m26\u{1b}[0m root \u{1b}[36msome_file_absolute\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/testcases/links/\u{1b}[0msome_file
-    +\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m  \u{1b}[1;32m9\u{1b}[0m root \u{1b}[36msome_file_relative\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m some_file
-    +\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m  \u{1b}[1;32m4\u{1b}[0m root \u{1b}[36musr\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/\u{1b}[1;34musr\u{1b}[0m/
-    -\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m  \u{1b}[1;32m7\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m \u{1b}[36mbroken\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mnowhere\u{1b}[0m
-    -\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m  \u{1b}[1;32m1\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m \u{1b}[36mcurrent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m.\u{1b}[0m/
-    -\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m \u{1b}[1;32m12\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m \u{1b}[36mforbidden\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31m/proc/1/root\u{1b}[0m
-    -\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m  \u{1b}[1;32m6\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m \u{1b}[36mitself\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mitself\u{1b}[0m
-    -\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m  \u{1b}[1;32m2\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m \u{1b}[36mparent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m..\u{1b}[0m/
-    -\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m  \u{1b}[1;32m1\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m \u{1b}[36mroot\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m/\u{1b}[0m/
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m some_file
-    -\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m \u{1b}[1;32m26\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m \u{1b}[36msome_file_absolute\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/testcases/links/\u{1b}[0msome_file
-    -\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m  \u{1b}[1;32m9\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m \u{1b}[36msome_file_relative\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m some_file
-    -\u{1b}[36ml\u{1b}[1;33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m  \u{1b}[1;32m4\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m \u{1b}[36musr\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/\u{1b}[1;34musr\u{1b}[0m/
-     
-   ✔ stderr is empty
-   5/6 successful
+ ✔ [1m‘exa -lF’[0m handles and classifies symlink kinds
+   6/6 successful
 
    ./xtests/dotfiles.toml
  ✔ [1m‘exa’[0m does not show hidden files (in grid view)
@@ -675,576 +516,41 @@
    ./xtests/git-ignore.toml
  ✔ [1m‘exa --git-ignore’[0m skips Git-ignored files
  ✔ [1m‘exa --git-ignore -1’[0m skips Git-ignored files
- ✘ [1m‘exa --git-ignore -l’[0m skips Git-ignored files
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git-ignore -lG’[0m skips Git-ignored files
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m    \u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m    \u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m    \u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m    \u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git-ignore -lR’[0m skips Git-ignored files
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-     
-     /testcases/git2/ignoreds/nested:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;92mfunky chicken.m4a\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;92mfunky chicken.m4a\u{1b}[0m
-     
-     /testcases/git2/ignoreds/nested2:
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git-ignore -lT’[0m skips Git-ignored files
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[36m/testcases/git2/\u{1b}[1;34mignoreds\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92mfunky chicken.m4a\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[36m/testcases/git2/\u{1b}[1;34mignoreds\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92mfunky chicken.m4a\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-     
-   ✔ stderr is empty
+ ✔ [1m‘exa --git-ignore -l’[0m skips Git-ignored files
+ ✔ [1m‘exa --git-ignore -lG’[0m skips Git-ignored files
+ ✔ [1m‘exa --git-ignore -lR’[0m skips Git-ignored files
+ ✔ [1m‘exa --git-ignore -lT’[0m skips Git-ignored files
  ✔ [1m‘exa --git-ignore -T’[0m skips Git-ignored files
- ✘ [1m‘exa --git-ignore -lR’[0m skips Git-ignored files in subfolders
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mdeeply\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mignoreds\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mdeeply\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mignoreds\u{1b}[0m
-     
-     /testcases/git2/deeply:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-     
-     /testcases/git2/deeply/nested:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mdirectory\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mrepository\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mdirectory\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mrepository\u{1b}[0m
-     
-     /testcases/git2/deeply/nested/directory:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m l8st
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m18\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m upd8d
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m l8st
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m18\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m upd8d
-     
-     /testcases/git2/deeply/nested/repository:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m subfile
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m subfile
-     
-     /testcases/git2/ignoreds:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-     
-     /testcases/git2/ignoreds/nested:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;92mfunky chicken.m4a\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;92mfunky chicken.m4a\u{1b}[0m
-     
-     /testcases/git2/ignoreds/nested2:
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git-ignore -lT’[0m skips Git-ignored files in subfolders
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[36m/testcases/\u{1b}[1;34mgit2\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mdeeply\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mdirectory\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m l8st
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m18\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m upd8d
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mrepository\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}        \u{2514}\u{2500}\u{2500}\u{1b}[0m subfile
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mignoreds\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m   \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m   \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m   \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92mfunky chicken.m4a\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m   \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[36m/testcases/\u{1b}[1;34mgit2\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mdeeply\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mdirectory\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m l8st
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m18\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m upd8d
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mrepository\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2502}        \u{2514}\u{2500}\u{2500}\u{1b}[0m subfile
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mignoreds\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m   \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m   \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m   \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92mfunky chicken.m4a\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m   \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-     
-   ✔ stderr is empty
+ ✔ [1m‘exa --git-ignore -lR’[0m skips Git-ignored files in subfolders
+ ✔ [1m‘exa --git-ignore -lT’[0m skips Git-ignored files in subfolders
  ✔ [1m‘exa --git-ignore -T’[0m skips Git-ignored files in subfolders
-   4/10 successful
+   10/10 successful
 
    ./xtests/git.toml
- ✘ [1m‘exa --git -l’[0m shows a Git status column
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mNN\u{1b}[0m \u{1b}[1;34madditions\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m \u{1b}[1;34medits\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[1;34mmoves\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mNN\u{1b}[0m \u{1b}[1;34madditions\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m \u{1b}[1;34medits\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[1;34mmoves\u{1b}[0m
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -lR’[0m shows a Git status column in every table
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mNN\u{1b}[0m \u{1b}[1;34madditions\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m \u{1b}[1;34medits\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[1;34mmoves\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mNN\u{1b}[0m \u{1b}[1;34madditions\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m \u{1b}[1;34medits\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[1;34mmoves\u{1b}[0m
-     
-     /testcases/git/additions:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[34mM\u{1b}[0m edited
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m staged
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m unstaged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[34mM\u{1b}[0m edited
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m staged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m unstaged
-     
-     /testcases/git/edits:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m both
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m15\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mM\u{1b}[38;5;244m-\u{1b}[0m staged
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m unstaged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m both
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m15\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mM\u{1b}[38;5;244m-\u{1b}[0m staged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m unstaged
-     
-     /testcases/git/moves:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m21\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m thither
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m21\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m thither
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -lT’[0m shows a Git status column alongside the tree
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mNN\u{1b}[0m \u{1b}[36m/testcases/\u{1b}[1;34mgit\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mNN\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34madditions\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[34mM\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m edited
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m staged
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m unstaged
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34medits\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m both
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m15\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mM\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m staged
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m unstaged
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[38;5;244m\u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mmoves\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m21\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[38;5;244m   \u{2514}\u{2500}\u{2500}\u{1b}[0m thither
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mNN\u{1b}[0m \u{1b}[36m/testcases/\u{1b}[1;34mgit\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mNN\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34madditions\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[34mM\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m edited
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m staged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m unstaged
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34medits\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m both
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m15\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mM\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m staged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m unstaged
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[38;5;244m\u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mmoves\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m21\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[38;5;244m   \u{2514}\u{2500}\u{2500}\u{1b}[0m thither
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -l’[0m with a directory argument shows the combined Git status column
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m21\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[36m/testcases/git/moves/\u{1b}[0mthither
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m21\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[36m/testcases/git/moves/\u{1b}[0mthither
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -l’[0m shows a Git status column containing new files
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[34mM\u{1b}[0m edited
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m staged
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m unstaged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[34mM\u{1b}[0m edited
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m staged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m unstaged
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -l’[0m shows a Git status column containing modified files
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m both
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m15\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mM\u{1b}[38;5;244m-\u{1b}[0m staged
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m unstaged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m both
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m15\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mM\u{1b}[38;5;244m-\u{1b}[0m staged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m unstaged
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -l’[0m shows a Git status column containing multiple statuses
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     /testcases/git/additions:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[34mM\u{1b}[0m edited
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m staged
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m unstaged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[34mM\u{1b}[0m edited
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m staged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m unstaged
-     
-     /testcases/git/edits:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m both
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m15\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mM\u{1b}[38;5;244m-\u{1b}[0m staged
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m unstaged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m both
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m15\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mM\u{1b}[38;5;244m-\u{1b}[0m staged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m unstaged
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -lGd’[0m with file arguments shows a Git status column
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[34mM\u{1b}[0m \u{1b}[36m/testcases/git/additions/\u{1b}[0medited      .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m15\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mM\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[36m/testcases/git/edits/\u{1b}[0mstaged
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[36m/testcases/git/additions/\u{1b}[0mstaged      .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m \u{1b}[36m/testcases/git/edits/\u{1b}[0munstaged
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[36m/testcases/git/additions/\u{1b}[0munstaged    .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m21\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[36m/testcases/git/moves/\u{1b}[0mthither
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m \u{1b}[36m/testcases/git/edits/\u{1b}[0mboth            \u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m--\u{1b}[0m \u{1b}[36m/\u{1b}[1;34mtestcases\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[34mM\u{1b}[0m \u{1b}[36m/testcases/git/additions/\u{1b}[0medited      .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m15\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mM\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[36m/testcases/git/edits/\u{1b}[0mstaged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[36m/testcases/git/additions/\u{1b}[0mstaged      .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m \u{1b}[36m/testcases/git/edits/\u{1b}[0munstaged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[36m/testcases/git/additions/\u{1b}[0munstaged    .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m21\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[36m/testcases/git/moves/\u{1b}[0mthither
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m \u{1b}[36m/testcases/git/edits/\u{1b}[0mboth            \u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m--\u{1b}[0m \u{1b}[36m/\u{1b}[1;34mtestcases\u{1b}[0m
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -l’[0m shows a Git status column with ignored statuses
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mdeeply\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mignoreds\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[1;34mtarget\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mdeeply\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mignoreds\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[1;34mtarget\u{1b}[0m
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -lR’[0m shows a Git status column in every table, handling ignored files and nested repositories
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mdeeply\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mignoreds\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[1;34mtarget\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mdeeply\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mignoreds\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[1;34mtarget\u{1b}[0m
-     
-     /testcases/git2/deeply:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-     
-     /testcases/git2/deeply/nested:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mdirectory\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mrepository\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mdirectory\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mrepository\u{1b}[0m
-     
-     /testcases/git2/deeply/nested/directory:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m l8st
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m18\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m upd8d
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m l8st
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m18\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m upd8d
-     
-     /testcases/git2/deeply/nested/repository:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m--\u{1b}[0m subfile
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m--\u{1b}[0m subfile
-     
-     /testcases/git2/ignoreds:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;92mmusic.mp3\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;92mmusic.mp3\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-     
-     /testcases/git2/ignoreds/nested:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;92m70s grove.mp3\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;92mfunky chicken.m4a\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;92m70s grove.mp3\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;92mfunky chicken.m4a\u{1b}[0m
-     
-     /testcases/git2/ignoreds/nested2:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;92mievan polkka.mp3\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;92mievan polkka.mp3\u{1b}[0m
-     
-     /testcases/git2/target:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m another ignored file
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m another ignored file
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -lT’[0m shows a Git status column alongside the tree, handling ignored files and nested repositories
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[36m/testcases/\u{1b}[1;34mgit2\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mdeeply\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mdirectory\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m l8st
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m18\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m upd8d
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mrepository\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m--\u{1b}[0m \u{1b}[38;5;244m\u{2502}        \u{2514}\u{2500}\u{2500}\u{1b}[0m subfile
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mignoreds\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92mmusic.mp3\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92m70s grove.mp3\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92mfunky chicken.m4a\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m--\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92mievan polkka.mp3\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;244m\u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mtarget\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;244m   \u{2514}\u{2500}\u{2500}\u{1b}[0m another ignored file
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[36m/testcases/\u{1b}[1;34mgit2\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mdeeply\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mdirectory\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m l8st
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m18\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m upd8d
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mrepository\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m--\u{1b}[0m \u{1b}[38;5;244m\u{2502}        \u{2514}\u{2500}\u{2500}\u{1b}[0m subfile
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mignoreds\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92mmusic.mp3\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92m70s grove.mp3\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92mfunky chicken.m4a\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m--\u{1b}[0m \u{1b}[38;5;244m\u{2502}  \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;244m\u{2502}     \u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[38;5;92mievan polkka.mp3\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m  \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;244m\u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[1;34mtarget\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;244m   \u{2514}\u{2500}\u{2500}\u{1b}[0m another ignored file
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -l’[0m with a directory argument shows ignored flags inside a directory
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;92mmusic.mp3\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;92mmusic.mp3\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -l’[0m with an ignored directory argument flags the contents as ignored
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m another ignored file
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m another ignored file
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -l --list-dirs’[0m with a directory argument doesn’t flag it as ignored if only the content is
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m--\u{1b}[0m \u{1b}[36m/testcases/git2/ignoreds/\u{1b}[1;34mnested2\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m--\u{1b}[0m \u{1b}[36m/testcases/git2/ignoreds/\u{1b}[1;34mnested2\u{1b}[0m
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -l’[0m with a nested repository argument uses the sub-repository rules
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m subfile
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m subfile
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -l’[0m with multiple directory arguments still gets the flags correct
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     /testcases/git2/deeply:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-     
-     /testcases/git2/ignoreds:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;92mmusic.mp3\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[38;5;92mmusic.m4a\u{1b}[0m
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[38;5;92mmusic.mp3\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;34mnested2\u{1b}[0m
-     
-     /testcases/git2/target:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m another ignored file
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m another ignored file
-     
-   ✔ stderr is empty
+ ✔ [1m‘exa --git -l’[0m shows a Git status column
+ ✔ [1m‘exa --git -lR’[0m shows a Git status column in every table
+ ✔ [1m‘exa --git -lT’[0m shows a Git status column alongside the tree
+ ✔ [1m‘exa --git -l’[0m with a directory argument shows the combined Git status column
+ ✔ [1m‘exa --git -l’[0m shows a Git status column containing new files
+ ✔ [1m‘exa --git -l’[0m shows a Git status column containing modified files
+ ✔ [1m‘exa --git -l’[0m shows a Git status column containing multiple statuses
+ ✔ [1m‘exa --git -lGd’[0m with file arguments shows a Git status column
+ ✔ [1m‘exa --git -l’[0m shows a Git status column with ignored statuses
+ ✔ [1m‘exa --git -lR’[0m shows a Git status column in every table, handling ignored files and nested repositories
+ ✔ [1m‘exa --git -lT’[0m shows a Git status column alongside the tree, handling ignored files and nested repositories
+ ✔ [1m‘exa --git -l’[0m with a directory argument shows ignored flags inside a directory
+ ✔ [1m‘exa --git -l’[0m with an ignored directory argument flags the contents as ignored
+ ✔ [1m‘exa --git -l --list-dirs’[0m with a directory argument doesn’t flag it as ignored if only the content is
+ ✔ [1m‘exa --git -l’[0m with a nested repository argument uses the sub-repository rules
+ ✔ [1m‘exa --git -l’[0m with multiple directory arguments still gets the flags correct
  ✔ [1m‘exa --git -l’[0m handles broken symlinks in Git repositories
- ✘ [1m‘exa --git -l’[0m handles non UTF8 file in Git repositories
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m P\u{1b}[31m\\u{8}\u{1b}[0m\u{fffd}UUU
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m P\u{1b}[31m\\u{8}\u{1b}[0m\u{fffd}UUU
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -l’[0m shows a Git status column for multiple repositories
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     /testcases/git:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mNN\u{1b}[0m \u{1b}[1;34madditions\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m \u{1b}[1;34medits\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[1;34mmoves\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mNN\u{1b}[0m \u{1b}[1;34madditions\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m \u{1b}[1;34medits\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[1;34mmoves\u{1b}[0m
-     
-     /testcases/git2:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mdeeply\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mignoreds\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[1;34mtarget\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mdeeply\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mignoreds\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m \u{1b}[1;34mtarget\u{1b}[0m
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -l’[0m shows a Git status column for multiple repositories across multiple directories
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     /testcases/git/additions:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[34mM\u{1b}[0m edited
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m staged
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m unstaged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[34mM\u{1b}[0m edited
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m staged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m unstaged
-     
-     /testcases/git2/deeply:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-     
-     /testcases/git/edits:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m both
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m15\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mM\u{1b}[38;5;244m-\u{1b}[0m staged
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m unstaged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m both
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m15\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mM\u{1b}[38;5;244m-\u{1b}[0m staged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m unstaged
-     
-     /testcases/git2/deeply/nested:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mdirectory\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mrepository\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mdirectory\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mrepository\u{1b}[0m
-     
-   ✔ stderr is empty
- ✘ [1m‘exa --git -l’[0m shows a Git status column for multiple repositories across multiple directories 2
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     /testcases/git2/deeply/nested/directory:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m l8st
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m18\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m upd8d
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m l8st
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m18\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m upd8d
-     
-     /testcases/git/edits:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m both
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m15\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mM\u{1b}[38;5;244m-\u{1b}[0m staged
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m unstaged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m both
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m15\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mM\u{1b}[38;5;244m-\u{1b}[0m staged
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m20\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[34mM\u{1b}[0m unstaged
-     
-     /testcases/git2/target:
-    +.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m another ignored file
-    -.\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[31mw\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m0\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m\u{1b}[2mI\u{1b}[0m another ignored file
-     
-     /testcases/git2/deeply:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[32mN\u{1b}[0m \u{1b}[1;34mnested\u{1b}[0m
-     
-     /testcases/git:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mNN\u{1b}[0m \u{1b}[1;34madditions\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m \u{1b}[1;34medits\u{1b}[0m
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[1;34mmoves\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mNN\u{1b}[0m \u{1b}[1;34madditions\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34mMM\u{1b}[0m \u{1b}[1;34medits\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m \u{1b}[38;5;244m-\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[32mN\u{1b}[38;5;244m-\u{1b}[0m \u{1b}[1;34mmoves\u{1b}[0m
-     
-   ✔ stderr is empty
+ ✔ [1m‘exa --git -l’[0m handles non UTF8 file in Git repositories
+ ✔ [1m‘exa --git -l’[0m shows a Git status column for multiple repositories
+ ✔ [1m‘exa --git -l’[0m shows a Git status column for multiple repositories across multiple directories
+ ✔ [1m‘exa --git -l’[0m shows a Git status column for multiple repositories across multiple directories 2
  ✔ [1m‘exa --git -l’[0m shows an empty status for no repository
  ✔ [1m‘exa --git -lG’[0m shows an empty status for no repository
-   3/23 successful
+   23/23 successful
 
    ./xtests/grid-details-view.toml
  ✔ [1m‘COLUMNS=40 exa -lG’[0m produces a grid with details of 1 column
@@ -1516,7 +822,7 @@
      Difference between expected and got:
     +\u{1b}[31mbroken\u{1b}[0m
     +\u{1b}[36mcurrent_dir\u{1b}[0m
-    +\u{1b}[36mforbidden\u{1b}[0m
+    +\u{1b}[31mforbidden\u{1b}[0m
     +\u{1b}[31mitself\u{1b}[0m
     +\u{1b}[36mparent_dir\u{1b}[0m
     +\u{1b}[36mroot\u{1b}[0m
@@ -2009,54 +1315,7 @@
  ✔ [1m‘exa -l --icons’[0m shows icons next to file names in long mode
  ✔ [1m‘exa -lG --icons’[0m shows icons next to file names in long-grid mode
  ✔ [1m‘exa -T --icons’[0m shows icons next to file names in tree mode
- ✘ [1m‘exa -lT --icons’[0m shows icons next to file names in long-tree mode
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m    \u{1b}[38;5;244m-\u{1b}[0m root      \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34m\u{f115} \u{1b}[36m/testcases/\u{1b}[1;34mfiles\u{1b}[0m
-    -\u{1b}[1;34md\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[0m\u{1b}[33mr\u{1b}[31mw\u{1b}[32mx\u{1b}[33mr\u{1b}[38;5;244m-\u{1b}[32mx\u{1b}[0m    \u{1b}[38;5;244m-\u{1b}[0m \u{1b}[1;33mvagrant\u{1b}[0m   \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[34m\u{f115} \u{1b}[36m/testcases/\u{1b}[1;34mfiles\u{1b}[0m
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m1\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 1_bytes
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m1.0\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 1_KiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m1.0\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 1_MiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m2\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 2_bytes
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m2.0\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 2_KiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m2.1\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 2_MiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m3\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 3_bytes
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m3.1\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 3_KiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m3.1\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 3_MiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m4\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 4_bytes
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m4.1\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 4_KiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m4.2\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 4_MiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m5\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 5_bytes
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m5.1\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 5_KiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m5.2\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 5_MiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m6\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 6_bytes
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m6.1\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 6_KiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m6.3\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 6_MiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m7\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 7_bytes
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m7.2\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 7_KiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m7.3\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 7_MiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m8\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 8_bytes
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m8.2\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 8_KiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m8.4\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 8_MiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m    \u{1b}[1;32m9\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 9_bytes
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m9.2\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 9_KiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m \u{1b}[1;32m9.4\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 9_MiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m   \u{1b}[1;32m10\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 10_bytes
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m10\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 10_KiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m10\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 10_MiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m   \u{1b}[1;32m11\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 11_bytes
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m11\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 11_KiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m12\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 11_MiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m   \u{1b}[1;32m12\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 12_bytes
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m12\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 12_KiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m13\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 12_MiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m   \u{1b}[1;32m13\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 13_bytes
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m13\u{1b}[0m\u{1b}[32mk\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{f016} 13_KiB
-     .\u{1b}[1;33mr\u{1b}[31mw\u{1b}[0m\u{1b}[38;5;244m-\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[33mr\u{1b}[38;5;244m--\u{1b}[0m  \u{1b}[1;32m14\u{1b}[0m\u{1b}[32mM\u{1b}[0m cassowary \u{1b}[34m 1 Jan 12:34\u{1b}[0m \u{1b}[38;5;244m\u{2514}\u{2500}\u{2500}\u{1b}[0m \u{f016} 13_MiB
-     
-   ✔ stderr is empty
+ ✔ [1m‘exa -lT --icons’[0m shows icons next to file names in long-tree mode
  ✘ [1m‘exa -1 --icons’[0m produces icons based on file types
    ✔ command was executed
    ✔ status code matches
@@ -2094,97 +1353,12 @@
      
    ✔ stderr is empty
  ✔ [1m‘exa -1 --icons’[0m produces icons based on permissions
- ✘ [1m‘exa -1 --icons’[0m produces icons for links
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     \u{1b}[36m\u{f016} broken\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mnowhere\u{1b}[0m
-     \u{1b}[36m\u{f115} current_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m.\u{1b}[0m
-    +\u{1b}[36m\u{f115} forbidden\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/proc/1/\u{1b}[1;34mroot\u{1b}[0m
-    -\u{1b}[36m\u{f016} forbidden\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31m/proc/1/root\u{1b}[0m
-     \u{1b}[36m\u{f016} itself\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mitself\u{1b}[0m
-     \u{1b}[36m\u{f115} parent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m..\u{1b}[0m
-     \u{1b}[36m\u{f115} root\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m/\u{1b}[0m
-     \u{f016} some_file
-     \u{1b}[36m\u{f016} some_file_absolute\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/testcases/links/\u{1b}[0msome_file
-     \u{1b}[36m\u{f016} some_file_relative\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m some_file
-     \u{1b}[36m\u{f115} usr\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/\u{1b}[1;34musr\u{1b}[0m
-     
-   ✔ stderr is empty
- ✘ [1m‘EXA_ICON_SPACING=0 exa -1 --icons’[0m puts no spaces between icons and file names
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     \u{1b}[36m\u{f016}broken\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mnowhere\u{1b}[0m
-     \u{1b}[36m\u{f115}current_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m.\u{1b}[0m
-    +\u{1b}[36m\u{f115}forbidden\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/proc/1/\u{1b}[1;34mroot\u{1b}[0m
-    -\u{1b}[36m\u{f016}forbidden\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31m/proc/1/root\u{1b}[0m
-     \u{1b}[36m\u{f016}itself\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mitself\u{1b}[0m
-     \u{1b}[36m\u{f115}parent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m..\u{1b}[0m
-     \u{1b}[36m\u{f115}root\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m/\u{1b}[0m
-     \u{f016}some_file
-     \u{1b}[36m\u{f016}some_file_absolute\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/testcases/links/\u{1b}[0msome_file
-     \u{1b}[36m\u{f016}some_file_relative\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m some_file
-     \u{1b}[36m\u{f115}usr\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/\u{1b}[1;34musr\u{1b}[0m
-     
-   ✔ stderr is empty
- ✘ [1m‘EXA_ICON_SPACING=1 exa -1 --icons’[0m puts one space between icons and file names
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     \u{1b}[36m\u{f016} broken\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mnowhere\u{1b}[0m
-     \u{1b}[36m\u{f115} current_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m.\u{1b}[0m
-    +\u{1b}[36m\u{f115} forbidden\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/proc/1/\u{1b}[1;34mroot\u{1b}[0m
-    -\u{1b}[36m\u{f016} forbidden\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31m/proc/1/root\u{1b}[0m
-     \u{1b}[36m\u{f016} itself\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mitself\u{1b}[0m
-     \u{1b}[36m\u{f115} parent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m..\u{1b}[0m
-     \u{1b}[36m\u{f115} root\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m/\u{1b}[0m
-     \u{f016} some_file
-     \u{1b}[36m\u{f016} some_file_absolute\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/testcases/links/\u{1b}[0msome_file
-     \u{1b}[36m\u{f016} some_file_relative\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m some_file
-     \u{1b}[36m\u{f115} usr\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/\u{1b}[1;34musr\u{1b}[0m
-     
-   ✔ stderr is empty
- ✘ [1m‘EXA_ICON_SPACING=2 exa -1 --icons’[0m puts two spaces between icons and file names
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     \u{1b}[36m\u{f016}  broken\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mnowhere\u{1b}[0m
-     \u{1b}[36m\u{f115}  current_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m.\u{1b}[0m
-    +\u{1b}[36m\u{f115}  forbidden\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/proc/1/\u{1b}[1;34mroot\u{1b}[0m
-    -\u{1b}[36m\u{f016}  forbidden\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31m/proc/1/root\u{1b}[0m
-     \u{1b}[36m\u{f016}  itself\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mitself\u{1b}[0m
-     \u{1b}[36m\u{f115}  parent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m..\u{1b}[0m
-     \u{1b}[36m\u{f115}  root\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m/\u{1b}[0m
-     \u{f016}  some_file
-     \u{1b}[36m\u{f016}  some_file_absolute\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/testcases/links/\u{1b}[0msome_file
-     \u{1b}[36m\u{f016}  some_file_relative\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m some_file
-     \u{1b}[36m\u{f115}  usr\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/\u{1b}[1;34musr\u{1b}[0m
-     
-   ✔ stderr is empty
- ✘ [1m‘EXA_ICON_SPACING=3 exa -1 --icons’[0m puts three spaces between icons and file names
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     \u{1b}[36m\u{f016}   broken\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mnowhere\u{1b}[0m
-     \u{1b}[36m\u{f115}   current_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m.\u{1b}[0m
-    +\u{1b}[36m\u{f115}   forbidden\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/proc/1/\u{1b}[1;34mroot\u{1b}[0m
-    -\u{1b}[36m\u{f016}   forbidden\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31m/proc/1/root\u{1b}[0m
-     \u{1b}[36m\u{f016}   itself\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mitself\u{1b}[0m
-     \u{1b}[36m\u{f115}   parent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m..\u{1b}[0m
-     \u{1b}[36m\u{f115}   root\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m/\u{1b}[0m
-     \u{f016}   some_file
-     \u{1b}[36m\u{f016}   some_file_absolute\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/testcases/links/\u{1b}[0msome_file
-     \u{1b}[36m\u{f016}   some_file_relative\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m some_file
-     \u{1b}[36m\u{f115}   usr\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/\u{1b}[1;34musr\u{1b}[0m
-     
-   ✔ stderr is empty
-   5/13 successful
+ ✔ [1m‘exa -1 --icons’[0m produces icons for links
+ ✔ [1m‘EXA_ICON_SPACING=0 exa -1 --icons’[0m puts no spaces between icons and file names
+ ✔ [1m‘EXA_ICON_SPACING=1 exa -1 --icons’[0m puts one space between icons and file names
+ ✔ [1m‘EXA_ICON_SPACING=2 exa -1 --icons’[0m puts two spaces between icons and file names
+ ✔ [1m‘EXA_ICON_SPACING=3 exa -1 --icons’[0m puts three spaces between icons and file names
+   11/13 successful
 
    ./xtests/ignore-glob.toml
  ✔ [1m‘exa -1 -I’[0m ignores based on a glob
@@ -2206,67 +1380,16 @@
    ./xtests/lines-view.toml
  ✔ [1m‘exa -1’[0m displays file names, one on each line
  ✔ [1m‘exa -1d’[0m displays, [1m‘.’[0m, [1m‘..’[0m, and [1m‘/’[0m correctly
- ✘ [1m‘exa -1’[0m lists the destination of symlinks
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     \u{1b}[36mbroken\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mnowhere\u{1b}[0m
-     \u{1b}[36mcurrent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m.\u{1b}[0m
-    +\u{1b}[36mforbidden\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/proc/1/\u{1b}[1;34mroot\u{1b}[0m
-    -\u{1b}[36mforbidden\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31m/proc/1/root\u{1b}[0m
-     \u{1b}[36mitself\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mitself\u{1b}[0m
-     \u{1b}[36mparent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m..\u{1b}[0m
-     \u{1b}[36mroot\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m/\u{1b}[0m
-     some_file
-     \u{1b}[36msome_file_absolute\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/testcases/links/\u{1b}[0msome_file
-     \u{1b}[36msome_file_relative\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m some_file
-     \u{1b}[36musr\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/\u{1b}[1;34musr\u{1b}[0m
-     
-   ✔ stderr is empty
- ✘ [1m‘exa -1d’[0m with file arguments lists the destination of symlinks
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     \u{1b}[36m/testcases/links/broken\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mnowhere\u{1b}[0m
-     \u{1b}[36m/testcases/links/current_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m.\u{1b}[0m
-    +\u{1b}[36m/testcases/links/forbidden\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/proc/1/\u{1b}[1;34mroot\u{1b}[0m
-    -\u{1b}[36m/testcases/links/forbidden\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31m/proc/1/root\u{1b}[0m
-     \u{1b}[36m/testcases/links/itself\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mitself\u{1b}[0m
-     \u{1b}[36m/testcases/links/parent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m..\u{1b}[0m
-     \u{1b}[36m/testcases/links/root\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m/\u{1b}[0m
-     \u{1b}[36m/testcases/links/\u{1b}[0msome_file
-     \u{1b}[36m/testcases/links/some_file_absolute\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/testcases/links/\u{1b}[0msome_file
-     \u{1b}[36m/testcases/links/some_file_relative\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m some_file
-     \u{1b}[36m/testcases/links/usr\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/\u{1b}[1;34musr\u{1b}[0m
-     
-   ✔ stderr is empty
-   2/4 successful
+ ✔ [1m‘exa -1’[0m lists the destination of symlinks
+ ✔ [1m‘exa -1d’[0m with file arguments lists the destination of symlinks
+   4/4 successful
 
    ./xtests/sorting.toml
  ✔ [1m‘exa -1 --sort=name’[0m sorts by file name
  ✔ [1m‘exa -1 --sort=Name’[0m sorts by file name (case-sensitively)
  ✔ [1m‘exa -1 --sort=ext’[0m sorts by file extension
  ✔ [1m‘exa -1 --sort=Ext’[0m sorts by file extension (case-sensitively)
- ✘ [1m‘exa -1 --sort=type’[0m sorts by file kind (files and symlinks)
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     some_file
-     \u{1b}[36mbroken\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mnowhere\u{1b}[0m
-     \u{1b}[36mcurrent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m.\u{1b}[0m
-    +\u{1b}[36mforbidden\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/proc/1/\u{1b}[1;34mroot\u{1b}[0m
-    -\u{1b}[36mforbidden\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31m/proc/1/root\u{1b}[0m
-     \u{1b}[36mitself\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mitself\u{1b}[0m
-     \u{1b}[36mparent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m..\u{1b}[0m
-     \u{1b}[36mroot\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m/\u{1b}[0m
-     \u{1b}[36msome_file_absolute\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/testcases/links/\u{1b}[0msome_file
-     \u{1b}[36msome_file_relative\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m some_file
-     \u{1b}[36musr\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/\u{1b}[1;34musr\u{1b}[0m
-     
-   ✔ stderr is empty
+ ✔ [1m‘exa -1 --sort=type’[0m sorts by file kind (files and symlinks)
  ✔ [1m‘exa -1 --sort=type’[0m sorts by file kind (special files)
  ✔ [1m‘exa -l --inode --sort=inode’[0m sorts by file inode
  ✔ [1m‘exa -1 --sort=modified’[0m sorts most recently modified at the bottom
@@ -2279,7 +1402,7 @@
  ✔ [1m‘exa -1 --sort=accessed’[0m sorts by accessed date
  ✔ [1m‘exa -G --sort=name -r’[0m with file arguments sorts by file name in reverse order
  ✔ [1m‘exa -1 --sort=name -r’[0m with file arguments sorts by file name in reverse order
-   16/17 successful
+   17/17 successful
 
    ./xtests/themes.toml
  ✔ exa uses [1m‘EXA_COLORS’[0m to theme symlinks
@@ -2297,32 +1420,6 @@
 
    ./xtests/tree-view.toml
  ✔ [1m‘exa -T’[0m produces a tree of file names
- ✘ [1m‘exa -T’[0m lists the destination of symlinks
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-     \u{1b}[36m/testcases/\u{1b}[1;34mlinks\u{1b}[0m
-     \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36mbroken\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mnowhere\u{1b}[0m
-     \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36mcurrent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m.\u{1b}[0m
-    +\u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36mforbidden\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/proc/1/\u{1b}[1;34mroot\u{1b}[0m
-    -\u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36mforbidden\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31m/proc/1/root\u{1b}[0m
-     \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36mitself\u{1b}[0m \u{1b}[31m->\u{1b}[0m \u{1b}[4;31mitself\u{1b}[0m
-     \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36mparent_dir\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m..\u{1b}[0m
-     \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36mroot\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m/\u{1b}[0m
-     \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m some_file
-     \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36msome_file_absolute\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/testcases/links/\u{1b}[0msome_file
-     \u{1b}[38;5;244m\u{251c}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36msome_file_relative\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m some_file
-     \u{1b}[38;5;244m\u{2514}\u{2500}\u{2500}\u{1b}[0m \u{1b}[36musr\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[36m/\u{1b}[1;34musr\u{1b}[0m
-     
-   ✔ stderr is empty
- ✘ [1m‘exa -T’[0m displays an inaccessible directory
-   ✔ command was executed
-   ✔ status code matches
-   ✘ stdout did not match the file
-     Difference between expected and got:
-    +\u{1b}[36m/proc/1/root\u{1b}[0m \u{1b}[38;5;244m->\u{1b}[0m \u{1b}[1;34m/\u{1b}[0m
-    -\u{1b}[36m/proc/1/root\u{1b}[0m
-     
-   ✔ stderr is empty
-   1/3 successful
+ ✔ [1m‘exa -T’[0m lists the destination of symlinks
+ ✔ [1m‘exa -T’[0m displays an inaccessible directory
+   3/3 successful
