@@ -13,16 +13,17 @@ jobs:
       - name: Run integration tests for a cargo-install
         run: |
           # become vagrant user for testing
-          su vagrant
           cd exa-pipelined
+          sudo -u vagrant bash <<EOF
           whoami
           sudo mkdir -p /vagrant
-          cd vagrant/
+          cd /vagrant/
           sudo ./devtools/dev-set-up-environment.sh 
           sudo -E ./vagrant-like-setup.sh
-          set -a; source /etc/environment; set +a;
-          source /vagrant/devtools/dev-bash.sh
+          set -a; source /etc/environment;
+          source /vagrant/devtools/dev-bash.sh; set +a;
           sudo ./devtools/dev-create-test-filesystem.sh 
           cargo build
           ./xtests/run.sh
+          EOF
 

@@ -10,7 +10,7 @@ jobs:
 
   # TODO: move to bottom after testing
   integration-tests-cargo:
-    needs: unit-tests-release
+    # needs: unit-tests-release
     uses: ./.github/workflows/integration-tests.yml
     
   format-release:
