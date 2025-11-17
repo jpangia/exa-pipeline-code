@@ -13,7 +13,7 @@ RUN ["apt", "update"]
 RUN ["apt", "install", "-y", "build-essential", "curl"]
 
 # install dependencies
-RUN ["apt", "install", "-y", "sudo", "git", "gcc", "curl", "wget", "systemd", "attr", "libgit2-dev", "zip", "fish", "zsh", "bash", "bash-completion"]
+RUN ["apt", "install", "-y", "sudo", "locales", "git", "gcc", "curl", "wget", "systemd", "attr", "libgit2-dev", "zip", "fish", "zsh", "bash", "bash-completion"]
 
 
 ### as vagrant user from now on ###

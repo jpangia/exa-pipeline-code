@@ -33,10 +33,11 @@ fi
 # locale generation
 
 # remove most of this file, it slows down locale-gen
-if grep -F -q "en_GB.UTF-8 UTF-8" /var/lib/locales/supported.d/en; then
+# if grep -F -q "en_GB.UTF-8 UTF-8" /var/lib/locales/supported.d/en; then
     echo "Removing existing locales"
+    mkdir -p /var/lib/locales/supported.d/
     echo "en_US.UTF-8 UTF-8" > /var/lib/locales/supported.d/en
-fi
+# fi
 
 # uncomment these from the config file
 if grep -F -q "# fr_FR.UTF-8" /etc/locale.gen; then
