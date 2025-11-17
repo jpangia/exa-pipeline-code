@@ -5,7 +5,7 @@ ENV TZ=UTC
 ENV testuser=vagrant
 
 # create vagrant user 
-RUN useradd --create-home --shell=/bin/bash --groups=sudo ${testuser}
+RUN useradd --create-home --shell=/bin/bash --groups=adm,cdrom,sudo,dip,plugdev ${testuser}
 RUN passwd -d ${testuser}
 
 # install dependencies

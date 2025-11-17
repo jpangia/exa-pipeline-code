@@ -15,16 +15,16 @@ source "/vagrant/devtools/dev-fixtures.sh"
 # directory to house new ones.
 if [[ -d "$TEST_ROOT" ]]; then
     echo -e "\033[1m[ 0/13]\033[0m Deleting existing test cases directory"
-    rm -rf "$TEST_ROOT"
+    sudo rm -rf "$TEST_ROOT"
 fi
 
-mkdir "$TEST_ROOT"
-chmod 777 "$TEST_ROOT"
-mkdir "$TEST_ROOT/empty"
+sudo mkdir "$TEST_ROOT"
+sudo chmod 777 "$TEST_ROOT"
+sudo mkdir "$TEST_ROOT/empty"
 
 
 # Awkward file size testcases.
-# This needs to set the files’ users at the very end.
+# This needs sudo to set the files’ users at the very end.
 mkdir "$TEST_ROOT/files"
 echo -e "\033[1m[ 1/13]\033[0m Creating file size testcases"
 for i in {1..13}; do
@@ -36,7 +36,7 @@ done
 touch -t $FIXED_DATE "$TEST_ROOT/files/"*
 touch -t $FIXED_DATE "$TEST_ROOT/files/"
 chmod 644 "$TEST_ROOT/files/"*
-chown $FIXED_USER:$FIXED_USER "$TEST_ROOT/files/"*
+sudo chown $FIXED_USER:$FIXED_USER "$TEST_ROOT/files/"*
 
 
 # File name extension testcases.
@@ -123,11 +123,11 @@ echo -ne "$TEST_ROOT/file-names/new-line-dir: [\n]/broken" | xargs -0 rm
 mkdir "$TEST_ROOT/specials"
 echo -e "\033[1m[ 4/13]\033[0m Creating special file kind testcases"
 
-mknod "$TEST_ROOT/specials/block-device" b  3 60
-mknod "$TEST_ROOT/specials/char-device"  c 14 40
-mknod "$TEST_ROOT/specials/named-pipe"   p
+sudo mknod "$TEST_ROOT/specials/block-device" b  3 60
+sudo mknod "$TEST_ROOT/specials/char-device"  c 14 40
+sudo mknod "$TEST_ROOT/specials/named-pipe"   p
 
-touch -t $FIXED_DATE "$TEST_ROOT/specials/"*
+sudo touch -t $FIXED_DATE "$TEST_ROOT/specials/"*
 
 
 # Awkward symlink testcases.
@@ -148,7 +148,7 @@ ln -s "$TEST_ROOT/links/some_file" "$TEST_ROOT/links/some_file_absolute"
 
 
 # Awkward passwd testcases.
-# is needed for these because we technically aren’t a member
+# sudo is needed for these because we technically aren’t a member
 # of the groups (because they don’t exist), and chown and chgrp
 # are smart enough to disallow it!
 mkdir "$TEST_ROOT/passwd"
@@ -156,11 +156,11 @@ echo -e "\033[1m[ 6/13]\033[0m Creating user and group testcases"
 
 touch -t $FIXED_DATE                  "$TEST_ROOT/passwd/unknown-uid"
 chmod 644                             "$TEST_ROOT/passwd/unknown-uid"
-chown $FIXED_BAD_UID:$FIXED_USER "$TEST_ROOT/passwd/unknown-uid"
+sudo chown $FIXED_BAD_UID:$FIXED_USER "$TEST_ROOT/passwd/unknown-uid"
 
 touch -t $FIXED_DATE                  "$TEST_ROOT/passwd/unknown-gid"
 chmod 644                             "$TEST_ROOT/passwd/unknown-gid"
-chown $FIXED_USER:$FIXED_BAD_GID "$TEST_ROOT/passwd/unknown-gid"
+sudo chown $FIXED_USER:$FIXED_BAD_GID "$TEST_ROOT/passwd/unknown-gid"
 
 
 # Awkward permission testcases.
@@ -173,13 +173,13 @@ echo -e "\033[1m[ 7/13]\033[0m Creating file permission testcases"
 mkdir                              "$TEST_ROOT/permissions/forbidden-directory"
 chmod 000                          "$TEST_ROOT/permissions/forbidden-directory"
 touch -t $FIXED_DATE               "$TEST_ROOT/permissions/forbidden-directory"
-chown $FIXED_USER:$FIXED_USER "$TEST_ROOT/permissions/forbidden-directory"
+sudo chown $FIXED_USER:$FIXED_USER "$TEST_ROOT/permissions/forbidden-directory"
 
 for perms in 000 001 002 004 010 020 040 100 200 400 644 755 777 1000 1001 2000 2010 4000 4100 7666 7777; do
     touch                              "$TEST_ROOT/permissions/$perms"
-    chown $FIXED_USER:$FIXED_USER "$TEST_ROOT/permissions/$perms"
-    chmod $perms                  "$TEST_ROOT/permissions/$perms"
-    touch -t $FIXED_DATE          "$TEST_ROOT/permissions/$perms"
+    sudo chown $FIXED_USER:$FIXED_USER "$TEST_ROOT/permissions/$perms"
+    sudo chmod $perms                  "$TEST_ROOT/permissions/$perms"
+    sudo touch -t $FIXED_DATE          "$TEST_ROOT/permissions/$perms"
 done
 
 
@@ -205,7 +205,7 @@ touch -t $FIXED_OLD_DATE -a "$TEST_ROOT/dates/plum"
 touch -t $FIXED_MED_DATE -a "$TEST_ROOT/dates/pear"
 touch -t $FIXED_NEW_DATE -a "$TEST_ROOT/dates/peach"
 
-chown $FIXED_USER:$FIXED_USER -R "$TEST_ROOT/dates"
+sudo chown $FIXED_USER:$FIXED_USER -R "$TEST_ROOT/dates"
 
 mkdir "$TEST_ROOT/far-dates"
 touch -t $FIXED_PAST_DATE    "$TEST_ROOT/far-dates/the-distant-past"
@@ -246,8 +246,8 @@ find "$TEST_ROOT/attributes" -exec touch {} -t $FIXED_DATE \;
 # but it only works on macos:
 #chmod +a "$FIXED_USER deny readextattr" "$TEST_ROOT/attributes"/**/*_forbidden
 
-chmod 000                        "$TEST_ROOT/attributes"/**/*_forbidden
-chown $FIXED_USER:$FIXED_USER -R "$TEST_ROOT/attributes"
+sudo chmod 000                        "$TEST_ROOT/attributes"/**/*_forbidden
+sudo chown $FIXED_USER:$FIXED_USER -R "$TEST_ROOT/attributes"
 
 
 # A sample Git repository
@@ -276,7 +276,7 @@ echo "more modifications!" | tee edits/unstaged edits/both additions/edited >/de
 touch additions/unstaged
 
 find "$TEST_ROOT/git" -exec touch {} -t $FIXED_DATE \;
-chown $FIXED_USER:$FIXED_USER -R "$TEST_ROOT/git"
+sudo chown $FIXED_USER:$FIXED_USER -R "$TEST_ROOT/git"
 
 
 # A second Git repository
@@ -316,7 +316,7 @@ touch subfile
 # the ‘deeply’ directory.
 
 find "$TEST_ROOT/git2" -exec touch {} -t $FIXED_DATE \;
-chown $FIXED_USER:$FIXED_USER -R "$TEST_ROOT/git2"
+sudo chown $FIXED_USER:$FIXED_USER -R "$TEST_ROOT/git2"
 
 
 # A third Git repository
@@ -331,7 +331,7 @@ ln -s aaa/aaa/a b
 
 # This normally fails with:
 find "$TEST_ROOT/git3" -exec touch {} -h -t $FIXED_DATE \;
-chown $FIXED_USER:$FIXED_USER -R "$TEST_ROOT/git3"
+sudo chown $FIXED_USER:$FIXED_USER -R "$TEST_ROOT/git3"
 
 
 # A fourth Git repository
@@ -345,7 +345,7 @@ git init >/dev/null
 touch 'P'$'\b\211''UUU'
 
 find "$TEST_ROOT/git4" -exec touch {} -h -t $FIXED_DATE \;
-chown $FIXED_USER:$FIXED_USER -R "$TEST_ROOT/git4"
+sudo chown $FIXED_USER:$FIXED_USER -R "$TEST_ROOT/git4"
 
 
 # Hidden and dot file testcases.
@@ -364,14 +364,14 @@ touch "$TEST_ROOT/hiddens/..extra-hidden"
 # ./hiddens/
 touch -t $FIXED_DATE               "$TEST_ROOT/hiddens/"*
 chmod 644                          "$TEST_ROOT/hiddens/"*
-chown $FIXED_USER:$FIXED_USER "$TEST_ROOT/hiddens/"*
+sudo chown $FIXED_USER:$FIXED_USER "$TEST_ROOT/hiddens/"*
 
 # .
 touch -t $FIXED_DATE               "$TEST_ROOT/hiddens"
 chmod 755                          "$TEST_ROOT/hiddens"
-chown $FIXED_USER:$FIXED_USER "$TEST_ROOT/hiddens"
+sudo chown $FIXED_USER:$FIXED_USER "$TEST_ROOT/hiddens"
 
 # ..
-touch -t $FIXED_DATE          "$TEST_ROOT"
-chmod 755                     "$TEST_ROOT"
-chown $FIXED_USER:$FIXED_USER "$TEST_ROOT"
+sudo touch -t $FIXED_DATE          "$TEST_ROOT"
+sudo chmod 755                     "$TEST_ROOT"
+sudo chown $FIXED_USER:$FIXED_USER "$TEST_ROOT"
