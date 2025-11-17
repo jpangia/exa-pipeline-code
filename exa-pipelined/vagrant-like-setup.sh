@@ -1,25 +1,11 @@
 #!/bin/bash
 
-# Install Just, the command runner.
-if hash just &>/dev/null; then
-    echo "just is already installed"
-else
-    cd $(mktemp -d)
-    trap 'exit' ERR
-    echo "Installing just"
-    wget -q "https://github.com/casey/just/releases/download/v0.8.3/just-v0.8.3-x86_64-unknown-linux-musl.tar.gz"
-    tar -xf "just-v0.8.3-x86_64-unknown-linux-musl.tar.gz"
-    cp just /usr/local/bin
-    cd -
-fi
-
 # Use a different ‘target’ directory on the VM than on the host.
 # By default it just uses the one in /vagrant/target, which can
 # cause problems if it has different permissions than the other
 # directories, or contains object files compiled for the host.
-echo 'PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/$testuser/.cargo/bin"' > /etc/environment
-echo 'CARGO_TARGET_DIR="/home/$testuser/target"'                                                     >> /etc/environment
-
+echo "PATH=\"/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/$testuser/.cargo/bin\"" > /etc/environment
+echo "CARGO_TARGET_DIR=\"/home/$testuser/target\""                                                     >> /etc/environment
 
 # Create a variety of misc scripts.
 
@@ -53,6 +39,7 @@ bash /vagrant/devtools/dev-help.sh > /etc/motd
 # Tell bash to execute a bunch of stuff when a session starts
 echo "source /vagrant/devtools/dev-bash.sh" > /home/$testuser/.bash_profile
 chown $testuser /home/$testuser/.bash_profile
+
 
 # Link the completion files so they’re “installed”:
 
