@@ -45,5 +45,6 @@ cd $(mktemp -d)
     cd -
 EOF
 
+USER root
 
 # RUN /bin/bash /$testuser/vagrant-like-setup.sh

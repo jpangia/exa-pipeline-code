@@ -9,22 +9,20 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-      - uses: actions/download-artifact@v3-node20
-        with:
-          name: build-artifacts
-          path: exa-pipelined/target/
 
       - name: Run integration tests for a cargo-install
         run: |
+          # become vagrant user for testing
+          su vagrant
           cd exa-pipelined
           whoami
           sudo mkdir -p /vagrant
           cd vagrant/
-          # sudo ./devtools/dev-set-up-environment.sh 
-          # sudo -E ./vagrant-like-setup.sh
-          # set -a; source /etc/environment; set +a;
-          # source /vagrant/devtools/dev-bash.sh
-          # sudo ./devtools/dev-create-test-filesystem.sh 
-          # cargo build
-          # ./xtests/run.sh
+          sudo ./devtools/dev-set-up-environment.sh 
+          sudo -E ./vagrant-like-setup.sh
+          set -a; source /etc/environment; set +a;
+          source /vagrant/devtools/dev-bash.sh
+          sudo ./devtools/dev-create-test-filesystem.sh 
+          cargo build
+          ./xtests/run.sh
 
