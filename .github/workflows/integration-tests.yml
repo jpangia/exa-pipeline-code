@@ -21,8 +21,9 @@ jobs:
           ls -l
           sudo ./devtools/dev-set-up-environment.sh 
           sudo -E ./vagrant-like-setup.sh
-          set -a; source /etc/environment; set +a;
-          source /vagrant/devtools/dev-bash.sh
+          cat /etc/environment
+          set -a; source /etc/environment
+          source /vagrant/devtools/dev-bash.sh; set +a;
           sudo ./devtools/dev-create-test-filesystem.sh 
           printenv
           cargo build
