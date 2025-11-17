@@ -16,6 +16,7 @@ jobs:
           cp -r exa-pipelined/ /vagrant/
           chown vagrant:vagrant -R /vagrant/
           sudo -u vagrant bash <<EOF
+          export testuser=vagrant
           whoami
           cd /vagrant/
           ls -l
