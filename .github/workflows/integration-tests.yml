@@ -12,22 +12,22 @@ jobs:
 
       - name: Run integration tests for a cargo-install
         run: |
-          # become vagrant user for testing
           cp -r exa-pipelined/ /vagrant/
           chown vagrant:vagrant -R /vagrant/
+          # become vagrant user for testing
           sudo -u vagrant bash <<EOF
           export testuser=vagrant
+          export canonical-results=$(realpath canonical-xtest-results.log)
           whoami
           cd /vagrant/
           ls -l
           sudo ./devtools/dev-set-up-environment.sh 
           sudo -E ./vagrant-like-setup.sh
-          cat /etc/environment
           set -a; source /etc/environment
           source /vagrant/devtools/dev-bash.sh; set +a;
           sudo ./devtools/dev-create-test-filesystem.sh 
-          printenv
           cargo build
-          ./xtests/run.sh
+          ./xtests/run.sh > test-results.log
+          diff -q test-results.log $canonical-results
           EOF
 
