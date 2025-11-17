@@ -4,11 +4,13 @@
 if hash just &>/dev/null; then
     echo "just is already installed"
 else
+    cd $(mktemp -d)
     trap 'exit' ERR
     echo "Installing just"
     wget -q "https://github.com/casey/just/releases/download/v0.8.3/just-v0.8.3-x86_64-unknown-linux-musl.tar.gz"
     tar -xf "just-v0.8.3-x86_64-unknown-linux-musl.tar.gz"
     cp just /usr/local/bin
+    cd -
 fi
 
 # Use a different ‘target’ directory on the VM than on the host.

@@ -1,12 +1,14 @@
 FROM jpangia/ubuntu-rust:1.90
 
+# create vagrant user 
+RUN useradd --create-home --shell=/bin/bash --groups=sudo vagrant
+# USER vagrant
+
 # set time zone to utc
 ENV TZ=UTC
 ENV testuser=vagrant
 
-RUN mkdir /$testuser
-COPY ./vagrant-like-setup.sh /$testuser/
-RUN chmod +x /$testuser/vagrant-like-setup.sh
+# RUN mkdir /$testuser
 
 # install dependencies
 RUN ["apt", "update"]
