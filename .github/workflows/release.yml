@@ -27,3 +27,7 @@ jobs:
     uses: ./.github/workflows/unit-tests.yml
     with:
       profile: release
+
+  integration-tests-cargo:
+    needs: unit-tests-release
+    uses: ./.github/workflows/integration-tests.yml
