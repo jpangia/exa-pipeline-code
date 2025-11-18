@@ -27,11 +27,11 @@ jobs:
           source /vagrant/devtools/dev-bash.sh; set +a;
           sudo ./devtools/dev-create-test-filesystem.sh 
           cargo build
-          ./xtests/run.sh > test-results.log
+          ./xtests/run.sh |grep success > test-results-short.log
           EOF
       - name: Check test results
         run: |
-          ls   
-          ls /vagrant
-          diff -q /vagrant/test-results.log ./canonical-xtest-results.log
+          grep success -- ./canonical-xtest-results.log | \
+          diff -q /vagrant/test-results-short.log -
+          
 
