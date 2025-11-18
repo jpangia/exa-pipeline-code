@@ -38,13 +38,14 @@ RUN ["cargo", "install", "cargo-hack@0.5.27"]
 RUN ["cargo", "install", "-q", "--git", "https://github.com/ogham/specsheet"]
 
 # install Just, the command runner
+# TODO: we had to sudo the cp; this might cause problems
 RUN <<EOF
 cd $(mktemp -d)
     trap 'exit' ERR
     echo "Installing just"
     wget -q "https://github.com/casey/just/releases/download/v0.8.3/just-v0.8.3-x86_64-unknown-linux-musl.tar.gz"
     tar -xf "just-v0.8.3-x86_64-unknown-linux-musl.tar.gz"
-    cp just /usr/local/bin
+    sudo cp just /usr/local/bin
     cd -
 EOF
 
