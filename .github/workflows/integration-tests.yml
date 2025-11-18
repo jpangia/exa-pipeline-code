@@ -18,7 +18,6 @@ jobs:
           # become vagrant user for testing
           sudo -u vagrant bash <<EOF
           export testuser=vagrant
-          export canonical-results='$(realpath canonical-xtest-results.log)'
           whoami
           cd /vagrant/
           ls -l
@@ -29,6 +28,10 @@ jobs:
           sudo ./devtools/dev-create-test-filesystem.sh 
           cargo build
           ./xtests/run.sh > test-results.log
-          diff -q test-results.log $canonical-results
           EOF
+      - name: Check test results
+        run: |
+          ls   
+          ls /vagrant
+          diff -q /vagrant/test-results.log ./canonical-xtest-results.log
 
