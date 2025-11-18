@@ -27,6 +27,7 @@ jobs:
           source /vagrant/devtools/dev-bash.sh; set +a;
           ./devtools/dev-create-test-filesystem.sh 
           cargo build
+          ./xtests/run.sh #test
           ./xtests/run.sh |grep success > test-results-short.log
           EOF
       - name: Check test results
