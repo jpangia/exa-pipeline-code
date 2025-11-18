@@ -4,7 +4,11 @@ on:
 jobs:
   run-integration-tests:
     runs-on: [self-hosted]
-    container: jpangia/ubuntu-integration:1.90
+    container: jpangia/${{ matrix.os }}:1.90
+
+    strategy:
+      matrix:
+        os: [arch-integration, ubuntu-integration]
 
     steps:
       - name: Checkout repository
