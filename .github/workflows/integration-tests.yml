@@ -8,7 +8,7 @@ jobs:
 
     strategy:
       matrix:
-        os: [arch-integration, ubuntu-integration]
+        os: [arch-integration, debian-integration]
 
     steps:
       - name: Checkout repository

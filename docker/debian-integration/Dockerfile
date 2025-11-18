@@ -1,4 +1,4 @@
-FROM ubuntu:latest
+FROM debian:latest
 
 # set time zone to utc
 ENV TZ=UTC
