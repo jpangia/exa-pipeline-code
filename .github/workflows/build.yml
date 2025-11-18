@@ -15,7 +15,7 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
-      - name: Build release
+      - name: Build
         run: |
           cd exa-pipelined
           cargo build --profile=${{inputs.profile}}
