@@ -17,7 +17,7 @@ jobs:
 
     strategy:
       matrix:
-        os: [ubuntu-rust, debian-rust, arch-rust]
+        os: [debian-rust, arch-rust]
 
     steps:
       - name: Checkout repository

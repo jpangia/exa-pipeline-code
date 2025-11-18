@@ -1,4 +1,4 @@
-FROM ubuntu:latest
+FROM debian:latest
 
 # set time zone to utc
 ENV TZ=UTC
@@ -16,7 +16,7 @@ RUN ["apt", "install", "-y", "build-essential", "curl"]
 RUN ["apt", "install", "-y", "sudo", "locales", "git", "gcc", "curl", "wget", "systemd", "attr", "libgit2-dev", "zip", "fish", "zsh", "bash", "bash-completion"]
 
 
-### as vagrant user from now on ###
+### as vagrant user ###
 USER vagrant
 
 # install rustup
@@ -45,6 +45,5 @@ cd $(mktemp -d)
     cd -
 EOF
 
+# return to being root
 USER root
-
-# RUN /bin/bash /$testuser/vagrant-like-setup.sh

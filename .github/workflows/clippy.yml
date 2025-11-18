@@ -10,7 +10,7 @@ jobs:
   run-clippy:
     runs-on: [self-hosted]
     container: 
-      image: jpangia/rust-clippy:1.90
+      image: jpangia/rust-builder:1.90
 
     steps:
       - uses: actions/checkout@v4
