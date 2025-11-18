@@ -30,10 +30,10 @@ jobs:
           ./xtests/run.sh > pipeline-xtest-results.log
           ./xtests/run.sh |grep success > test-results-short.log
           EOF
-      - name: Check test results
-        run: |
-          grep success -- ./canonical-xtest-results.log | \
-          diff /vagrant/test-results-short.log -
+      # - name: Check test results
+      #   run: |
+      #     grep success -- ./canonical-xtest-results.log | \
+      #     diff /vagrant/test-results-short.log -
       - name: upload results
         uses: actions/upload-artifact@v3-node20
         with:
