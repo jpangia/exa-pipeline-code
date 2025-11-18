@@ -7,6 +7,11 @@ on:
       - 'main'
 
 jobs:
+  # TODO put this back when done testing
+  integration-tests-cargo:
+    # needs: unit-tests-release
+    uses: ./.github/workflows/integration-tests.yml
+
   format-release:
     uses: ./.github/workflows/rustfmt.yml
     
@@ -28,6 +33,3 @@ jobs:
     with:
       profile: release
       
-  integration-tests-cargo:
-    needs: unit-tests-release
-    uses: ./.github/workflows/integration-tests.yml
