@@ -32,6 +32,6 @@ jobs:
       - name: Check test results
         run: |
           grep success -- ./canonical-xtest-results.log | \
-          diff -q /vagrant/test-results-short.log -
+          diff /vagrant/test-results-short.log -
           
 
