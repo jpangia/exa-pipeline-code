@@ -47,6 +47,14 @@ if grep -F -q "# ja_JP.UTF-8" /etc/locale.gen; then
     sed -i '/ja_JP.UTF-8/s/^# //g' /etc/locale.gen
 fi
 
+# account for comment lines without spaces (like in arch)
+if grep -F -q "#fr_FR.UTF-8" /etc/locale.gen; then
+    sed -i '/fr_FR.UTF-8/s/^#//g' /etc/locale.gen
+fi
+if grep -F -q "#ja_JP.UTF-8" /etc/locale.gen; then
+    sed -i '/ja_JP.UTF-8/s/^#//g' /etc/locale.gen
+fi
+
 # only regenerate locales if the config files are newer than the locale archive
 if [[ ( /var/lib/locales/supported.d/en -nt /usr/lib/locale/locale-archive ) || \
       ( /etc/locale_gen                 -nt /usr/lib/locale/locale-archive ) ]]; then

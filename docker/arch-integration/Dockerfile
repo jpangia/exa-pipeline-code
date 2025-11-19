@@ -12,15 +12,23 @@ RUN passwd -d ${testuser}
 RUN mkdir -p /etc/sudoers.d/
 RUN echo '%wheel ALL=(ALL) NOPASSWD: ALL' > /etc/sudoers.d/wheel_nopasswd
 
+COPY --chmod=644 --chown=root:root pacman.conf /etc/pacman.conf
+
+# change umask for root
+RUN echo 'umask 002' >> /root/.bashrc
+
 # install dependencies
 RUN ["pacman", "-Sy", "--noconfirm", "base-devel"]
 
 # install dependencies
-RUN ["pacman", "-Sy", "--noconfirm", "sudo", "git", "gcc", "curl", "wget", "attr", "libgit2", "zip", "fish", "zsh", "bash", "bash-completion"]
+RUN ["pacman", "-Sy", "--noconfirm", "sudo", "git", "gcc", "glibc", "curl", "wget", "attr", "libgit2", "zip", "fish", "zsh", "bash", "bash-completion"]
 
 
 ### as vagrant user ###
 USER vagrant
+
+# change umask for vagrant
+RUN echo 'umask 002' >> /home/vagrant/.bashrc
 
 # install rustup
 RUN curl https://sh.rustup.rs -sSf | sh -s -- -y --target=1.90

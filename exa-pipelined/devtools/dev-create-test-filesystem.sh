@@ -8,6 +8,9 @@ if [[ ! -d "/vagrant" ]]; then
     exit 1
 fi
 
+# ensure new files have the right default permissions
+umask 0002
+
 source "/vagrant/devtools/dev-fixtures.sh"
 
 
@@ -256,6 +259,7 @@ echo -e "\033[1m[10/13]\033[0m Creating Git testcases (1/4)"
 mkdir "$TEST_ROOT/git"
 cd    "$TEST_ROOT/git"
 git init >/dev/null
+git config --global --add safe.directory $TEST_ROOT/git
 
 mkdir edits additions moves
 
@@ -285,6 +289,7 @@ echo -e "\033[1m[11/13]\033[0m Creating Git testcases (2/4)"
 mkdir -p "$TEST_ROOT/git2/deeply/nested/directory"
 cd       "$TEST_ROOT/git2"
 git init >/dev/null
+git config --global --add safe.directory $TEST_ROOT/git2
 
 touch "deeply/nested/directory/upd8d"
 git add "deeply/nested/directory/upd8d"
@@ -309,6 +314,8 @@ touch "target/another ignored file"
 mkdir "deeply/nested/repository"
 cd    "deeply/nested/repository"
 git init >/dev/null
+git config --global --add safe.directory $TEST_ROOT/git2/deeply/nested/repository
+
 touch subfile
 # This file, ‘subfile’, should _not_ be marked as a new file by exa, because
 # it’s in the sub-repository but hasn’t been added to it. Were the sub-repo not
@@ -325,6 +332,7 @@ echo -e "\033[1m[12/13]\033[0m Creating Git testcases (3/4)"
 mkdir -p "$TEST_ROOT/git3"
 cd       "$TEST_ROOT/git3"
 git init >/dev/null
+git config --global --add safe.directory $TEST_ROOT/git3
 
 # Create a symbolic link pointing to a non-existing file
 ln -s aaa/aaa/a b
@@ -340,6 +348,7 @@ echo -e "\033[1m[12/13]\033[0m Creating Git testcases (4/4)"
 mkdir -p "$TEST_ROOT/git4"
 cd       "$TEST_ROOT/git4"
 git init >/dev/null
+git config --global --add safe.directory $TEST_ROOT/git4
 
 # Create a non UTF-8 file
 touch 'P'$'\b\211''UUU'
