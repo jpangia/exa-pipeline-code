@@ -7,30 +7,27 @@ on:
       - 'main'
 
 jobs:
-  # TODO put this back when done testing
-  integration-tests-cargo:
-    # needs: unit-tests-release
-    uses: ./.github/workflows/integration-tests.yml
-
-    # TODO: uncomment when done debugging
-  # format-release:
-  #   uses: ./.github/workflows/rustfmt.yml
+  format-release:
+    uses: ./.github/workflows/rustfmt.yml
     
-  # build-release:
-  #   needs: format-release
-  #   uses: ./.github/workflows/build.yml
-  #   with:
-  #     profile: release
+  build-release:
+    needs: format-release
+    uses: ./.github/workflows/build.yml
+    with:
+      profile: release
 
-  # clippy-release:
-  #   needs: build-release
-  #   uses: ./.github/workflows/clippy.yml
-  #   with:
-  #     profile: release
+  clippy-release:
+    needs: build-release
+    uses: ./.github/workflows/clippy.yml
+    with:
+      profile: release
 
-  # unit-tests-release:
-  #   needs: clippy-release
-  #   uses: ./.github/workflows/unit-tests.yml
-  #   with:
-  #     profile: release
+  unit-tests-release:
+    needs: clippy-release
+    uses: ./.github/workflows/unit-tests.yml
+    with:
+      profile: release
       
+  integration-tests-cargo:
+    needs: unit-tests-release
+    uses: ./.github/workflows/integration-tests.yml
