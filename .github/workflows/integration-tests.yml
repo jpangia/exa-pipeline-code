@@ -25,6 +25,7 @@ jobs:
           whoami
           cd /vagrant/
           ls -l
+          ls -al /usr/share/zsh/
           sudo ./devtools/dev-set-up-environment.sh 
           sudo -E ./vagrant-like-setup.sh
           set -a; source /etc/environment
