@@ -8,8 +8,8 @@ jobs:
 
     strategy:
       matrix:
-        os: [debian-integration]
-        # os: [debian-integration, arch-integration]
+        os: [debian-integration, arch-integration]
+        # os: [debian-integration]
 
     steps:
       - name: Checkout repository
