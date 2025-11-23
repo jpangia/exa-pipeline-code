@@ -52,4 +52,4 @@ jobs:
         uses: actions/upload-artifact@v3-node20
         with:
           name: exa.deb
-          path: /vagrant/target/debian/exa_0.10.1-1_amd64.deb
+          path: exa-pipelined/target/debian/exa_0.10.1-1_amd64.deb
