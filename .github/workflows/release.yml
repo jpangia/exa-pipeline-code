@@ -31,3 +31,25 @@ jobs:
   integration-tests-cargo:
     needs: unit-tests-release
     uses: ./.github/workflows/integration-tests.yml
+
+  build-deb:
+    runs-on: [self-hosted]
+    container: jpangia/rust-builder:1.90
+
+    # needs: integration-tests-cargo
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: build debian package
+        run: |
+          cd exa-pipelined
+          just man
+          cargo deb
+      
+      - name: upload results
+        uses: actions/upload-artifact@v3-node20
+        with:
+          name: exa.deb
+          path: /vagrant/target/debian/exa_0.10.1-1_amd64.deb
