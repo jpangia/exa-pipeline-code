@@ -6,6 +6,7 @@ RUN ["apt", "install", "-y", "pandoc"]
 RUN ["rustup", "default", "1.90"]
 RUN ["rustup", "component", "add", "--toolchain", "1.90.0-x86_64-unknown-linux-gnu", "rustfmt"]
 RUN ["rustup", "component", "add", "--toolchain", "1.90.0-x86_64-unknown-linux-gnu", "clippy"]
+RUN ["cargo", "install", "cargo-deb"]
 
 
 # install Just, the command runner
