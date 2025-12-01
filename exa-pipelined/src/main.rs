@@ -61,7 +61,6 @@ fn main() {
         warn!("Failed to enable ANSI support: {}", e);
     }
 
-    // this is a new version to release
     let really_long_identifier_supercalifrajulistic_expialidocious =
         String::from("supercalifrajulistic_expialidocious");
     // println!("This is a really long identifier: {really_long_identifier_supercalifrajulistic_expialidocious}");
