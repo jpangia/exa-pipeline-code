@@ -47,10 +47,10 @@ jobs:
           cd exa-pipelined
           just man
           cargo deb
-          cp exa-pipelined/target/debian/exa_0.10.1-1_amd64.deb exa.deb
+          cp exa-pipelined/target/debian/exa_0.10.1-1_amd64.deb exa_${{ github.ref_name }}.deb
       
       - name: upload results
         uses: actions/upload-artifact@v3-node20
         with:
           name: debian-package
-          path: exa.deb
+          path: exa_${{ github.ref_name }}.deb
