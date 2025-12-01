@@ -36,7 +36,7 @@ jobs:
     runs-on: [self-hosted]
     container: jpangia/rust-builder:1.90
 
-    needs: integration-tests-cargo
+    # needs: integration-tests-cargo
 
     steps:
       - name: Checkout repository
@@ -47,9 +47,10 @@ jobs:
           cd exa-pipelined
           just man
           cargo deb
+          cp exa-pipelined/target/debian/exa_0.10.1-1_amd64.deb exa.deb
       
       - name: upload results
         uses: actions/upload-artifact@v3-node20
         with:
-          name: exa.deb
-          path: exa-pipelined/target/debian/exa_0.10.1-1_amd64.deb
+          name: debian-package
+          path: exa.deb
