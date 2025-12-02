@@ -14,15 +14,18 @@ the release.
 # Files
 The application that this pipeline is built for is found at: [`./exa-pipelined`](./exa-pipelined/)
 
-The pipeline code can be found in [`.github/workflows`](./.github/workflows/)
+The pipeline code can be found in [`./.github/workflows`](./.github/workflows/)
 
-Non-code deliverables and a few development notes can be found in [`docs`](./docs)
+Non-code deliverables and a few development notes can be found in [`./docs`](./docs)
 
 ### [`./docker`](./docker/)
 Contains Dockerfiles for all Docker images used in the pipeline, as well as a helper script to
 make pushing the images to Dockerhub easier.
 
 ## Workflow descriptions
+Below are the Github Actions Workflows written for this project.
+All workflows are found in [`./.github/workflows`](./.github/workflows/).
+
 ### [`dev.yml`](./.github/workflows/dev.yml)
 The workflow to run on development or feature branches. Triggered by pushing to any branch that
 is not `main` and not a branch with name beginning in `release-`. Runs style checking, linting, and
