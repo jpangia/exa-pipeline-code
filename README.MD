@@ -1,5 +1,5 @@
 # Description
-This is a Continuous Integration pipeline written to support the `exa` project (original repository). 
+This is a Continuous Integration pipeline written to support the `exa` project ([original repository](https://github.com/ogham/exa)). 
 This pipeline runs a combination of style checking, linting, unit tests, and integration tests on newly 
 pushed code. If development code is pushed, only style checking, linting, and unit tests are run.
 If release code is pushed, style checks, linting, unit tests, and integration tests are all run. 
