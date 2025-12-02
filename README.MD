@@ -1,9 +1,10 @@
 # Description
 This is a Continuous Integration pipeline written to support the `exa` project ([original repository](https://github.com/ogham/exa)). 
+Exa is a replacement for the classic `ls` command written in Rust.
 This pipeline runs a combination of style checking, linting, unit tests, and integration tests on newly 
 pushed code. If development code is pushed, only style checking, linting, and unit tests are run.
 If release code is pushed, style checks, linting, unit tests, and integration tests are all run. 
-Then, if the tests all pass, a debian package is built and uploaded to action artifacts to go with
+Then, if the tests all pass, a debian package is built and uploaded as a Github Actions artifact to go with
 the release.
 
 
@@ -11,19 +12,20 @@ the release.
 [see this document](./docs/proposal/project-proposal.md)
 
 # Files
-The application that this pipeline is built for is found at: [exa-pipelined](./exa-pipelined/)
+The application that this pipeline is built for is found at: [`./exa-pipelined`](./exa-pipelined/)
 
-The pipeline code will be found in [`.github/workflows`](./.github/workflows/)
+The pipeline code can be found in [`.github/workflows`](./.github/workflows/)
 
-Non-code deliverables will be found in [`docs`](./docs)
+Non-code deliverables and a few development notes can be found in [`docs`](./docs)
 
-### [docker](./docker/)
-Contains Dockerfiles for all Docker images used in the pipeline.
+### [`./docker`](./docker/)
+Contains Dockerfiles for all Docker images used in the pipeline, as well as a helper script to
+make pushing the images to Dockerhub easier.
 
 ## Workflow descriptions
 ### [`dev.yml`](./.github/workflows/dev.yml)
 The workflow to run on development or feature branches. Triggered by pushing to any branch that
-is not `main` or a branch with name beginning in `release-`. Runs style checking, linting, and 
+is not `main` and not a branch with name beginning in `release-`. Runs style checking, linting, and
 unit testing.
 
 ### [`build.yml`](./.github/workflows/build.yml)
