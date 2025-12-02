@@ -1,5 +1,9 @@
 # Description
-TODO
+[blurb about the project]
+
+## Workflow descriptions
+### [dev.yml](./.github/workflows/dev.yml)
+
 
 # Project Proposal
 [see this document](./docs/proposal/project-proposal.md)
