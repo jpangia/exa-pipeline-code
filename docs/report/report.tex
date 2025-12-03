@@ -1,0 +1,165 @@
+\documentclass{article}
+\usepackage{float} % for pinning figures to a location
+\usepackage{geometry} % for page layout
+\usepackage{graphicx} % Required for inserting images
+\usepackage{hyperref} % for hyperlinks
+\usepackage{indentfirst} % to indent paragraphs at the beginning of sections
+\usepackage{listings} % for line wrapping verbatim blocks
+\usepackage{xcolor} % for colored text
+
+% custom commands %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand{\todo}[1]{\textcolor{red}{TODO: #1}}
+\newcommand{\fillme}{\todo{FILL ME}}
+\newcommand{\monthdue}{\textcolor{red}{FILL ME}}
+
+% end custom commands %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% configure geometry %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\geometry{margin=1in}
+% end configure geometry %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% configure listings %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\lstset{
+breaklines=true
+}
+% end configure listings %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\title{\texttt{exa} Pipelined Report}
+\author{Author: James Pangia }
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+
+\subsection{Problem Statement}
+
+The problem is that open-source projects can be difficult to install and even harder to contribute to. 
+\href{https://github.com/ogham/exa}{\texttt{exa}} is an (albeit outdated) open-source rewrite of the Unix utility \texttt{ls} written in the Rust programming language.
+
+This problem is important because open source programs make for a healthier freer software ecosystem. Open-source projects are great because they don't cost money to download, and you can always check the code to see what is actually going on. However, open-source projects can also be difficult to use and even harder to contribute to because the number of contributors can result in divergent code styles in different parts of the project.
+
+Our solution is that we built a pipeline that will style-check, lint, test, and package \texttt{exa} for Debian to help provide a smoother experience for developers and users alike. 
+The linting and testing ensures that the project is cohesive and functional for developers. 
+The style checking helps the project to appear almost as if it was all written by one developer. 
+Testing program functionality will give confidence that the project is functioning correctly.
+Finally, packaging will provide a one-command setup experience for users so that they need not worry about installing dependencies, or even installing Rust in a particular way.
+
+\subsection{Summary}
+We built a Continuous Integration pipeline that does the following tasks:
+\begin{itemize}
+    \item style checking using \texttt{rustfmt}
+    \item pre-compiling code to speed up later steps
+    \item linting for common errors using \texttt{clippy}
+    \item Unit testing
+    \item Integration testing
+    \item Packaging the code into a Debian package
+\end{itemize}
+    
+
+\section{Technical Approach}
+Figure~\ref{fig:pipeline} shows a visual diagram of the pipeline.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figures/pipeline-design.pdf}
+\caption{\texttt{exa} Pipeline Schematic}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{description of pipeline}
+The pipeline has 2 branches that code can take. 
+The first branch is for if the code is pushed to a non-release branch. This code will be subject to style checking, linting, and unit testing. This branch is intended to help keep the code clean and functional during development.
+The second branch is for code pushed to the \texttt{main} branch or a branch whose name begins with ``\texttt{release-}.'' This code is subject to integration testing after passing the style checking, linting, and unit testing. Then, if the integration tests pass, the code is packaged into a Debian package, and stored as an artifact. This branch is intended to help test code in preparation for making a new release. Once the pipeline passes and the \texttt{.deb} package is uploaded, the release engineer can create the new release and attach the \texttt{.deb} package to it.
+
+\subsubsection{Job Descriptions}
+\textbf{Rustfmt}
+
+This stage runs basic style checks for code properties such as line width, function length, and tab width. 
+We also forbid use of some Rust-specific shorthand expressions because they can hurt readability.
+
+\textbf{Build}
+
+This stage pre-builds the code to speed up later stages.
+
+\textbf{Clippy}
+
+This stage checks the code for common coding errors that are either incorrect or bad practices. \texttt{clippy} has many, many lints available, as seen \href{https://rust-lang.github.io/rust-clippy/stable/index.html}{here}. 
+We choose to raise an error on code that falls into the \href{https://rust-lang.github.io/rust-clippy/stable/index.html?groups=correctness}{correctness category} or the \href{https://rust-lang.github.io/rust-clippy/stable/index.html?groups=perf}{performance category}. 
+Then, we raise a warning for all other \texttt{clippy} lint categories.
+
+\textbf{Unit Tests}
+
+This stage runs a suite of unit tests that \texttt{exa} has already defined. 
+
+\textbf{Integration Tests}
+
+This stage runs a suite of integration tests that \texttt{exa} has already defined. 
+Originally, this suite of unit tests was run in a virtual machine configured using \href{https://developer.hashicorp.com/vagrant}{Vagrant}. 
+Because CI pipeline jobs run in a Docker container, we were unable to simply launch the Vagrant virtual machine in the pipeline job. 
+To work around this, we reverse-engineered the filesystem configurations that Vagrant encoded, and set up a Docker container to configure itself similarly to the Vagrant virtual machine.
+
+\textbf{Debian Package}
+
+This stage constructs a Debian package from the code using the \href{https://github.com/kornelski/cargo-deb}{cargo-deb} extension to Rust's Cargo package manager.
+
+
+
+\subsubsection{Quality Gates}
+
+\textbf{Rustfmt}
+
+If the code does not pass any of the style checks checks, then the pipeline fails and the developer should fix these style issues before pushing again.
+
+\textbf{Build}
+
+The code must compile without error to pass this stage
+
+\textbf{Clippy}
+
+The code must not contain code snippets that violate any denied lints. If the code only exhibits warnings, the code is allowed to pass.
+
+\textbf{Unit Tests}
+
+If any unit tests fail, the code is not allowed to pass.
+
+\textbf{Integration Tests}
+
+\texttt{exa} had a suite of integration tests defined in it already. However, even when running the test suite as the original repository intended, not all of the integration tests passed. 
+In order to maintain focus on building the pipeline and minimize the time spent working on \texttt{exa} code, we opted to record the outcomes of a manual run of the test suite and use that test outcome as the quality gate that the code under test must meet. 
+If the code does not pass the same tests that the saved test outcome passed, then the code is not allowed to pass.
+
+\textbf{Debian Package}
+
+If the debian packaging process encounters and error, then this stage fails.
+
+\section{Retrospective}
+
+\subsection{What Went Well}
+Once I learned how to work with Github Actions, the process of writing the workflows was quite smooth. 
+Most of the two pipelines were did the same task with small tweaks, which lent itself well to defining a reusable workflow for each job and defining arguments to tweak the behavior, and then using that workflow in the actual jobs with particular arguments.
+
+
+\subsection{What Went Wrong}
+The two biggest problem points were (1) the learning curve associated with code reuse in Github Actions, and (2) converting a Vagrant virtual machine to a Docker container. 
+The first was simply a time sink that needed study, but was made worse by the fact that we had prior experience with Gitlab CI pipelines which have a very different design philosophy than Github Actions do.
+The second was again a time sink that required us to learn how Vagrant worked, reverse-engineer the Vagrant configuration file, and construct a combination of Dockerfile and setup scripts that mimicked what the Vagrant configurations did.
+
+\subsection{What Would We Change} 
+There isn't a lot that we would change in this project. 
+We are satisfied with what we were able to build in the time we had to work on it. 
+Given more time, we would make a more robust logging system that would write its logs to a persistent location, add a code security scanning stage, and add a manual job to partially automate creation of a release.
+
+\subsection{Technical Commits}
+Below are 3 commits indicating technical contribution:
+\begin{itemize}
+    \item \href{https://github.ncsu.edu/jpangia/exa-pipeline-code/pull/15/commits/6db4792c217c4c86cd40eac8c858113454fbd44c}{\texttt{6db4792}: ``dockerfiles for unit tests"}
+    \item \href{https://github.ncsu.edu/jpangia/exa-pipeline-code/pull/16/commits/50b45189da5f4c49b37a8ae3788cab6c6c7b1268}{\texttt{50b4518}: ``start converting Vagrantfile to Dockerfile"}
+    \item \href{https://github.ncsu.edu/jpangia/exa-pipeline-code/pull/19/commits/6c11d45a8532a625102c07b71784546814969ab7}{\texttt{6c11d45}: ``initial push of debian build"}
+\end{itemize}
+
+\section{LLM Usage}
+LLMs were used as ``advanced Google" to aid in information gathering, but they were not used for code or text generation, and no code to our recollection was copy-pasted into any part of this project.
+
+\end{document}
